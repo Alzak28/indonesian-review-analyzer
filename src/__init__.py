@@ -1,0 +1,1 @@
+"""Indonesian Review Analyzer package."""
