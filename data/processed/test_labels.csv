@@ -1,0 +1,101 @@
+review_id,comment,sentiment,topics,labeled_at
+rev_6480,"Kok jadi gini sih, zonk banget",positive,"[""product quality"", ""price""]",2026-11-30T09:46:56.559080+00:00
+rev_2462,Dari segi kualitas standard,negative,"[""product quality"", ""shipping"", ""service""]",2026-11-30T09:47:18.721203+00:00
+rev_2879,Produk mantap sekali,positive,"[""product quality""]",2026-11-30T09:48:30.875776+00:00
+rev_6799,Recommended nih pembeliannya,positive,"[""service""]",2026-11-30T09:48:44.100849+00:00
+rev_6336,Senang banget deh barangnya,positive,"[""product quality""]",2026-11-30T09:48:52.980512+00:00
+rev_4402,Ya so-so aja,neutral,[],2026-11-30T09:49:00.350842+00:00
+rev_2173,Pembelian yang bad,negative,[],2026-11-30T09:49:04.635307+00:00
+rev_2476,lumayan untuk harga segini,neutral,"[""price""]",2026-11-30T09:49:15.709150+00:00
+rev_1566,Transaksi parah banget juga jangan beli,negative,"[""shipping"", ""price"", ""service""]",2026-11-30T09:49:21.538492+00:00
+rev_1608,Produk ini zonk total bahkan,negative,"[""product quality"", ""shipping"", ""packaging"", ""price"", ""service""]",2026-11-30T09:49:31.117484+00:00
+rev_2680,"Design mengecewakan, seller buruk",negative,"[""product quality"", ""packaging"", ""service""]",2026-11-30T09:49:40.384200+00:00
+rev_5843,Senang memang barangnya,positive,[],2026-11-30T09:49:51.811836+00:00
+rev_1197,Barang oke deh sih,neutral,[],2026-11-30T09:49:55.748003+00:00
+rev_5170,Kecewa berat! Produk cacat dan seller tidak tanggung jawab.,negative,"[""product quality"", ""packaging"", ""service""]",2026-11-30T09:50:07.519523+00:00
+rev_1074,"mengecewakan sekali Barangnya, ga recommended",negative,[],2026-11-30T09:50:11.540035+00:00
+rev_3422,"Pengiriman top, mantap",positive,[],2026-11-30T09:50:15.313464+00:00
+rev_5969,Top banget ini barangnya,positive,"[""product quality""]",2026-11-30T09:50:18.885852+00:00
+rev_4546,Barang cukup sih,neutral,[],2026-11-30T09:50:21.582124+00:00
+rev_4383,Pelayanan biasa,neutral,"[""service""]",2026-11-30T09:50:24.572370+00:00
+rev_4157,disappointing sekali Pengirimannya,negative,"[""shipping""]",2026-11-30T09:50:40.864662+00:00
+rev_3656,"Pelayanan memuaskan, recommended",positive,"[""service""]",2026-11-30T09:50:46.303232+00:00
+rev_0239,"Wow packaging profesional banget, dibungkus koran doang 👏",negative,"[""packaging""]",2026-11-30T09:51:01.412957+00:00
+rev_3792,"Barang luar biasa, recommended",positive,"[""product quality""]",2026-11-30T09:51:04.745995+00:00
+rev_1215,Pembelian ini berkualitas tinggi juga,positive,[],2026-11-30T09:51:10.160494+00:00
+rev_2402,harga memadai,neutral,"[""price""]",2026-11-30T09:51:15.336481+00:00
+rev_6233,"Kok bisa gini deh, ga pas",negative,"[""other""]",2026-11-30T09:51:24.997804+00:00
+rev_6376,"Kok gini nih, rusak semua",negative,"[""shipping"", ""packaging""]",2026-11-30T09:51:29.613196+00:00
+rev_5718,"Tidak murahan, sangat berkualitas!",positive,"[""product quality"", ""price""]",2026-11-30T09:51:35.613931+00:00
+rev_6151,Mantap nih seller,positive,"[""service""]",2026-11-30T09:51:38.915051+00:00
+rev_6009,Oke gitu seller,neutral,[],2026-11-30T09:51:42.974430+00:00
+rev_3206,Pengiriman mayan sih,neutral,"[""shipping""]",2026-11-30T09:51:46.538778+00:00
+rev_2722,Very parah kualitasnya,negative,"[""product quality""]",2026-11-30T09:51:52.492821+00:00
+rev_6747,Recommended banget emang,positive,[],2026-11-30T09:51:56.150371+00:00
+rev_5245,Memuaskan memang seller,positive,"[""service""]",2026-11-30T09:52:02.829820+00:00
+rev_4905,Tidak mengecewakan sedikitpun! Top!,positive,[],2026-11-30T09:52:07.264559+00:00
+rev_0177,"Desain oke, fungsional, harga bersahabat, tapi material agak cheap feeling",positive,"[""price""]",2026-11-30T09:52:22.318297+00:00
+rev_1803,Kualitas cukup lumayan juga,neutral,[],2026-11-30T09:52:28.611552+00:00
+rev_5045,"Bagus sekali pelayanannya, bagus mengabaikan komplain!",negative,"[""service""]",2026-11-30T09:52:34.430348+00:00
+rev_1438,Kualitas remarkable jempol,positive,[],2026-11-30T09:52:43.708019+00:00
+rev_1372,Semuanya impressive juga puas banget,positive,"[""product quality"", ""shipping"", ""packaging"", ""price"", ""service""]",2026-11-30T09:52:51.163944+00:00
+rev_6562,"Kok gini dong, ga sesuai warna",negative,"[""shipping"", ""service""]",2026-11-30T09:53:00.843582+00:00
+rev_2517,Dari segi pelayanan fair,neutral,"[""service""]",2026-11-30T09:53:06.109003+00:00
+rev_3613,Design top banget,positive,"[""product quality""]",2026-11-30T09:53:09.796953+00:00
+rev_6028,Senang lah produknya,positive,"[""product quality""]",2026-11-30T09:53:13.145679+00:00
+rev_2457,mayan untuk harga segini,positive,"[""product quality"", ""price""]",2026-11-30T09:53:18.448828+00:00
+rev_4990,"Lumayan aja, cukup deh.",neutral,[],2026-11-30T09:53:22.723375+00:00
+rev_4374,memadai aja,neutral,[],2026-11-30T09:53:25.309696+00:00
+rev_0245,Kualitas juara! Sekali pakai langsung menyerah,negative,"[""product quality""]",2026-11-30T09:53:33.379954+00:00
+rev_0865,"Pembelian banget spectacular, terbaik",positive,[],2026-11-30T09:53:38.610383+00:00
+rev_5737,"Kok jadi gini dong, rusak semua",negative,"[""packaging""]",2026-11-30T09:53:42.222387+00:00
+rev_0469,ya okelah standar bgt,neutral,[],2026-11-30T09:53:44.583937+00:00
+rev_0101,Masih oke,neutral,[],2026-11-30T09:53:46.339149+00:00
+rev_4381,Produk lumayan aja,neutral,[],2026-11-30T09:53:47.850235+00:00
+rev_4128,Pengiriman sangat ga worth it,negative,"[""shipping""]",2026-11-30T09:53:52.695433+00:00
+rev_2548,Ya reguler aja,neutral,[],2026-11-30T09:53:55.780729+00:00
+rev_1912,recommended dari segala segi,neutral,[],2026-11-30T09:53:58.903415+00:00
+rev_4602,Material standar sih,neutral,[],2026-11-30T09:54:23.883969+00:00
+rev_0217,Beneran ini ori? Kok rasanya KW,negative,"[""product quality""]",2026-11-30T09:54:29.415542+00:00
+rev_2275,"Sangat rusak, tidak akan beli lagi",negative,"[""product quality"", ""packaging""]",2026-11-30T09:54:35.125319+00:00
+rev_4047,Kecewa dengan Packaging yang rusak,negative,"[""packaging""]",2026-11-30T09:54:38.267239+00:00
+rev_1744,Kualitas fair enough serta,neutral,[],2026-11-30T09:54:40.816347+00:00
+rev_0800,cukup banget,neutral,[],2026-11-30T09:54:42.321674+00:00
+rev_2149,"Seller sangat ga helpful, produk jelek",negative,"[""product quality"", ""service""]",2026-11-30T09:54:47.806341+00:00
+rev_0037,Produk ori tapi packingnya kurang rapi,negative,"[""packaging""]",2026-11-30T09:54:51.491458+00:00
+rev_4442,Packaging biasa,neutral,[],2026-11-30T09:54:53.779918+00:00
+rev_0842,"magnificent sekali Pengirimannya, terbaik",positive,"[""shipping""]",2026-11-30T09:54:57.947908+00:00
+rev_3063,Banget dreadful barangnya,negative,"[""product quality""]",2026-11-30T09:55:23.359088+00:00
+rev_1657,Pembelian ini awful sekali sungguh,negative,[],2026-11-30T09:55:35.640943+00:00
+rev_3404,Puas dengan Pengiriman yang premium,positive,"[""shipping""]",2026-11-30T09:55:43.044088+00:00
+rev_4840,"Wow, senang banget ditipu!",negative,"[""service""]",2026-11-30T09:55:55.771927+00:00
+rev_2024,"Seller baik sekali, produk brilliant",positive,"[""product quality"", ""service""]",2026-11-30T09:56:01.717020+00:00
+rev_3044,"Memuaskan luar biasa, recommended",positive,[],2026-11-30T09:56:06.990372+00:00
+rev_1317,Pengalaman belanja brilliant sungguh,positive,[],2026-11-30T09:56:10.114027+00:00
+rev_2197,"bad banget, kecewa berat",negative,[],2026-11-30T09:56:13.271343+00:00
+rev_4556,Produk acceptable sih,positive,"[""product quality""]",2026-11-30T09:56:17.699525+00:00
+rev_2471,Ya oke aja,neutral,[],2026-11-30T09:56:20.743193+00:00
+rev_6173,Puas sih produknya,positive,[],2026-11-30T09:56:23.299326+00:00
+rev_0233,"Syahdu banget barangnya, mantul",positive,[],2026-11-30T09:56:28.643415+00:00
+rev_6003,"Kok bisa gini nih, ga sesuai model",negative,"[""product quality""]",2026-11-30T09:56:35.257878+00:00
+rev_4224,ga worth it sekali Kualitasnya,negative,"[""product quality""]",2026-11-30T09:56:39.118728+00:00
+rev_2155,"horrible banget, kapok",negative,"[""other""]",2026-11-30T09:56:43.350907+00:00
+rev_5916,Mantap banget barangnya,positive,"[""product quality""]",2026-11-30T09:56:46.888593+00:00
+rev_2392,Cukup mayan,neutral,[],2026-11-30T09:56:49.276721+00:00
+rev_3298,Seller jutek aja,negative,"[""service""]",2026-11-30T09:56:51.972954+00:00
+rev_2687,Sungguh zonk pelayanannya,negative,"[""service""]",2026-11-30T09:56:54.835140+00:00
+rev_4394,Seller oke,positive,"[""service""]",2026-11-30T09:56:57.499496+00:00
+rev_2164,"Seller sangat ga profesional, produk rusak",negative,"[""product quality"", ""service""]",2026-11-30T09:57:02.909091+00:00
+rev_5466,Bagus gitu seller,positive,"[""service""]",2026-11-30T09:57:07.945270+00:00
+rev_6551,Puas deh barangnya,positive,"[""product quality""]",2026-11-30T09:57:11.756307+00:00
+rev_3214,Lumayan aja,neutral,"[""other""]",2026-11-30T09:57:14.387456+00:00
+rev_6044,Bagus sih pelayanannya,positive,"[""service""]",2026-11-30T09:57:17.793131+00:00
+rev_2045,"Seller jujur, produk mantap",positive,"[""product quality"", ""service""]",2026-11-30T09:57:21.085799+00:00
+rev_0050,"Barang sesuai ekspektasi, cuma garansi cuma sebulan",positive,"[""product quality""]",2026-11-30T09:57:25.741555+00:00
+rev_2184,produk benar-benar terrible,negative,"[""product quality""]",2026-11-30T09:57:29.574413+00:00
+rev_3277,Material premium sih,positive,"[""product quality""]",2026-11-30T09:57:33.257137+00:00
+rev_4900,Bagus banget! Bahan tebal dan jahitan rapi.,positive,"[""product quality"", ""other""]",2026-11-30T09:57:37.869500+00:00
+rev_1047,"Produk sangat pathetic, parah",negative,"[""product quality""]",2026-11-30T09:57:41.388370+00:00
+rev_6536,"Gimana ya dong, kecewa parah",negative,"[""other""]",2026-11-30T09:57:47.251792+00:00
+rev_1242,Kualitas top markotop,positive,"[""product quality""]",2026-11-30T09:57:50.423676+00:00
+rev_0734,disappointed dengan kualitas yang ga layak,negative,"[""product quality""]",2026-11-30T09:57:54.880576+00:00

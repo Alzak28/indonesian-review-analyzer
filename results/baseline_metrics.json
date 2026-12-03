@@ -1,0 +1,106 @@
+{
+  "n_reviews": 100,
+  "sentiment": {
+    "macro_f1": 0.8646,
+    "accuracy": 0.87,
+    "per_class": {
+      "positive": {
+        "precision": 0.8947,
+        "recall": 0.85,
+        "f1": 0.8718,
+        "support": 40
+      },
+      "neutral": {
+        "precision": 0.75,
+        "recall": 0.875,
+        "f1": 0.8077,
+        "support": 24
+      },
+      "negative": {
+        "precision": 0.9412,
+        "recall": 0.8889,
+        "f1": 0.9143,
+        "support": 36
+      }
+    },
+    "confusion_matrix_labels": [
+      "positive",
+      "neutral",
+      "negative"
+    ],
+    "confusion_matrix": [
+      [
+        34,
+        4,
+        2
+      ],
+      [
+        3,
+        21,
+        0
+      ],
+      [
+        1,
+        3,
+        32
+      ]
+    ]
+  },
+  "topics": {
+    "micro_f1": 0.6108,
+    "macro_f1": 0.4963,
+    "per_topic": {
+      "product quality": {
+        "precision": 0.6571,
+        "recall": 0.6571,
+        "f1": 0.6571,
+        "support": 35,
+        "predicted_count": 35
+      },
+      "shipping": {
+        "precision": 0.8333,
+        "recall": 0.4545,
+        "f1": 0.5882,
+        "support": 11,
+        "predicted_count": 6
+      },
+      "packaging": {
+        "precision": 0.6667,
+        "recall": 0.2,
+        "f1": 0.3077,
+        "support": 10,
+        "predicted_count": 3
+      },
+      "price": {
+        "precision": 1.0,
+        "recall": 0.4444,
+        "f1": 0.6154,
+        "support": 9,
+        "predicted_count": 4
+      },
+      "service": {
+        "precision": 0.9444,
+        "recall": 0.7083,
+        "f1": 0.8095,
+        "support": 24,
+        "predicted_count": 18
+      },
+      "other": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5,
+        "predicted_count": 7
+      }
+    }
+  },
+  "timing": {
+    "seconds_per_review": 0.001925,
+    "ms_per_review": 1.9248
+  },
+  "errors": {
+    "total_wrong_rows": 48,
+    "sentiment_wrong": 13,
+    "topics_wrong": 44
+  }
+}

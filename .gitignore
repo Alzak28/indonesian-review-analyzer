@@ -2,6 +2,12 @@
 .env
 .env.*
 !.env.example
+.streamlit/secrets.toml
+
+# Uploaded / temporary user files
+uploads/
+*.tmp
+*.log
 
 # Python
 .venv/

@@ -1,0 +1,34 @@
+{
+  "n_reviews": 100,
+  "baseline": {
+    "sentiment_macro_f1": 0.8646,
+    "sentiment_accuracy": 0.87,
+    "topic_micro_f1": 0.6108,
+    "topic_macro_f1": 0.4963,
+    "ms_per_review": 1.9248,
+    "seconds_per_review": 0.001925,
+    "cost_per_1000_usd": 0.0,
+    "total_wrong_rows": 48
+  },
+  "llm": {
+    "sentiment_macro_f1": 0.8673,
+    "sentiment_accuracy": 0.88,
+    "topic_micro_f1": 0.7135,
+    "topic_macro_f1": 0.5409,
+    "ms_per_review": 578.9911,
+    "seconds_per_review": 0.578991,
+    "cost_per_1000_usd": 0.10758,
+    "total_cost_100_usd": 0.010758,
+    "total_input_tokens": 66424,
+    "total_output_tokens": 1324,
+    "failed_reviews": 0,
+    "total_wrong_rows": 44
+  },
+  "disagreements": {
+    "total": 35,
+    "sentiment_disagreements": 9,
+    "topic_disagreements": 30,
+    "baseline_exact_match_on_disagree": 7,
+    "llm_exact_match_on_disagree": 11
+  }
+}

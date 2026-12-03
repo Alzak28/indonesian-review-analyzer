@@ -1,0 +1,101 @@
+review_id,pred_sentiment,pred_topics,latency_ms
+rev_6480,negative,[],2.6493
+rev_2462,neutral,[],2.4053
+rev_2879,positive,"[""product quality""]",1.7883
+rev_6799,positive,[],1.6669
+rev_6336,positive,"[""product quality""]",1.6692
+rev_4402,neutral,[],1.6531
+rev_2173,negative,[],1.722
+rev_2476,neutral,"[""price""]",1.664
+rev_1566,negative,"[""other""]",2.0
+rev_1608,negative,"[""product quality""]",1.7423
+rev_2680,negative,"[""service"", ""other""]",1.7002
+rev_5843,positive,"[""product quality""]",1.7017
+rev_1197,neutral,"[""product quality""]",1.586
+rev_5170,negative,"[""product quality"", ""service""]",1.7445
+rev_1074,negative,[],1.7704
+rev_3422,positive,"[""shipping""]",1.6361
+rev_5969,positive,"[""product quality""]",1.5986
+rev_4546,neutral,"[""product quality""]",1.8357
+rev_4383,neutral,"[""service""]",1.6595
+rev_4157,negative,"[""shipping""]",1.7656
+rev_3656,positive,"[""service""]",1.7897
+rev_0239,negative,"[""packaging""]",1.902
+rev_3792,positive,[],1.9379
+rev_1215,positive,[],1.8777
+rev_2402,neutral,"[""product quality"", ""price""]",1.8435
+rev_6233,negative,[],2.2569
+rev_6376,negative,[],1.775
+rev_5718,positive,"[""product quality""]",1.7483
+rev_6151,positive,"[""service""]",1.6414
+rev_6009,positive,"[""service""]",1.675
+rev_3206,neutral,"[""shipping""]",1.6459
+rev_2722,negative,"[""product quality""]",1.799
+rev_6747,positive,[],1.6585
+rev_5245,positive,"[""service""]",2.0128
+rev_4905,negative,"[""other""]",1.8527
+rev_0177,neutral,"[""product quality"", ""price""]",1.9318
+rev_1803,neutral,"[""product quality""]",2.1338
+rev_5045,positive,"[""service""]",1.9888
+rev_1438,positive,[],1.8199
+rev_1372,positive,[],1.856
+rev_6562,negative,[],2.0495
+rev_2517,neutral,"[""service""]",1.8718
+rev_3613,positive,"[""other""]",1.7787
+rev_6028,positive,"[""product quality""]",1.7736
+rev_2457,neutral,"[""price""]",1.8184
+rev_4990,neutral,[],1.7841
+rev_4374,neutral,[],1.7626
+rev_0245,negative,"[""product quality""]",1.8564
+rev_0865,positive,[],2.1931
+rev_5737,negative,[],2.3187
+rev_0469,neutral,[],2.0603
+rev_0101,positive,[],1.9088
+rev_4381,neutral,"[""product quality""]",1.9208
+rev_4128,negative,"[""shipping""]",1.9613
+rev_2548,neutral,[],1.9249
+rev_1912,positive,[],2.2828
+rev_4602,neutral,"[""product quality""]",2.0963
+rev_0217,neutral,[],2.2915
+rev_2275,negative,[],2.0596
+rev_4047,negative,"[""packaging""]",1.9532
+rev_1744,neutral,"[""product quality""]",2.1025
+rev_0800,neutral,[],2.2768
+rev_2149,negative,"[""product quality"", ""service"", ""other""]",2.9048
+rev_0037,neutral,"[""product quality""]",2.3305
+rev_4442,neutral,"[""packaging""]",2.1235
+rev_0842,positive,"[""shipping""]",1.9891
+rev_3063,negative,"[""product quality""]",1.8474
+rev_1657,negative,"[""other""]",1.794
+rev_3404,positive,"[""shipping""]",1.7665
+rev_4840,negative,[],2.7601
+rev_2024,positive,"[""product quality"", ""service""]",2.0187
+rev_3044,positive,[],2.1066
+rev_1317,positive,[],1.823
+rev_2197,negative,[],1.7835
+rev_4556,neutral,"[""product quality""]",1.7366
+rev_2471,neutral,[],1.9191
+rev_6173,positive,"[""product quality""]",2.3277
+rev_0233,positive,"[""product quality""]",1.9376
+rev_6003,negative,[],1.9515
+rev_4224,negative,"[""product quality""]",1.7253
+rev_2155,negative,[],1.6533
+rev_5916,positive,"[""product quality""]",1.6284
+rev_2392,neutral,[],1.5879
+rev_3298,negative,"[""service""]",1.6901
+rev_2687,negative,"[""service""]",3.2476
+rev_4394,positive,"[""service""]",3.2857
+rev_2164,negative,"[""product quality"", ""service""]",1.9676
+rev_5466,positive,"[""service""]",1.7787
+rev_6551,positive,"[""product quality""]",1.6588
+rev_3214,neutral,[],1.6191
+rev_6044,positive,"[""service""]",1.6763
+rev_2045,positive,"[""product quality"", ""service""]",2.3218
+rev_0050,neutral,[],1.8735
+rev_2184,negative,"[""product quality""]",1.7392
+rev_3277,positive,"[""product quality""]",1.9103
+rev_4900,positive,[],1.7634
+rev_1047,negative,"[""product quality"", ""other""]",1.6729
+rev_6536,negative,[],1.6744
+rev_1242,positive,"[""product quality""]",1.6952
+rev_0734,negative,"[""product quality""]",2.0392

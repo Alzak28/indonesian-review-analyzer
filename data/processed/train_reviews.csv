@@ -1,0 +1,301 @@
+review_id,comment,rating,category
+rev_7017,Worth it deh pembeliannya,4,
+rev_0833,Biasa saja tidak ada yang spesial,3,ambiguous
+rev_5039,"Wow banget deh, kirain bakal jelek ternyata bagus!",5,
+rev_2899,Sangat terrible sekali,1,short_vague
+rev_1221,Produk ini exceptional sungguh terbaik,5,aspect_based
+rev_0132,Standar aja,4,short_vague
+rev_0429,jlek prh gk worth,1,typos_informal
+rev_4848,"Gimana nih dong, kecewa parah",2,
+rev_5247,Oke memang pelayanannya,5,
+rev_3018,Produk ini recommended sekali,5,aspect_based
+rev_6643,Mantap nih kualitasnya,5,
+rev_6815,"Kenapa gini ya, ga sesuai ukuran",1,
+rev_1084,"Pelayanan atrocious, terrible banget",1,short_vague
+rev_3000,Produk super wonderful,5,aspect_based
+rev_2182,"Overall poor, tidak recommended",1,aspect_based
+rev_3412,Pelayanan sangat berkualitas,5,short_vague
+rev_2077,kualitas benar-benar wonderful,5,short_vague
+rev_4350,Material normal aja,3,ambiguous
+rev_4450,Design fair lah,3,ambiguous
+rev_3733,Barang sangat mantap,5,short_vague
+rev_3077,Dari segi kualitas very rusak,1,aspect_based
+rev_6357,"Kok gini, cacat",1,
+rev_0319,Lumayan sih,3,short_vague
+rev_2890,Barang so-so saja,3,short_vague
+rev_4331,"Packaging terrible, zonk",1,short_vague
+rev_0927,"Material top banget, top",5,short_vague
+rev_5273,"Tidak kecewa sama sekali, mantap!",5,
+rev_4838,"Transaksi sangat memuaskan, seller profesional dan produk berkualitas tinggi",5,aspect_based
+rev_0756,"Seller ga jujur, produk mengecewakan",1,aspect_based
+rev_6236,"Kenapa gini deh, ga cocok",1,
+rev_3671,Pengiriman top banget,5,short_vague
+rev_3016,Dari segi barang luar biasa wonderful,5,aspect_based
+rev_6743,"Gimana ini, kecewa parah",1,
+rev_3599,Puas dengan Material yang recommended,5,short_vague
+rev_0393,Harga bersahabat tapi kualitas bikin nangis,2,mixed_sentiment
+rev_1978,Puas dengan seller yang mantap,4,short_vague
+rev_6937,Senang emang produknya,4,
+rev_2746,Pembelian lumayan,3,ambiguous
+rev_0457,ngecewain bgt seller ny,1,typos_informal
+rev_2820,Barang rusak semua,1,short_vague
+rev_1512,Barang nya zonk total serta,1,aspect_based
+rev_4310,Design sangat buruk,1,short_vague
+rev_1649,Dari awal sampai akhir cacat banget dan,1,aspect_based
+rev_6911,"Kenapa jadi gini sih, ga sesuai warna",1,
+rev_3043,Banget superb barangnya,5,aspect_based
+rev_3852,zonk sekali Packagingnya,1,short_vague
+rev_4352,Design biasa lah,3,ambiguous
+rev_2916,parah sekali sekali,1,short_vague
+rev_2862,Barang cacat semua,1,short_vague
+rev_0079,Tidak akan beli lagi,2,negation
+rev_3543,recommended sekali Designnya,5,short_vague
+rev_0712,"Barang parah banget, kualitas juga parah",2,short_vague
+rev_4513,Produk so-so lah,3,ambiguous
+rev_4750,Dengan budget 50rb mengecewakan,2,contextual
+rev_4726,Tidak sesuai harga,1,negation
+rev_5848,Keren banget emang,5,
+rev_5582,Oke banget gw produknya,5,
+rev_3779,Puas dengan Material yang memuaskan,5,short_vague
+rev_5962,"Kenapa gini sih, ga sesuai warna",1,
+rev_6897,"Kok bisa gini ya, beda banget",1,
+rev_5667,"Kok bisa gini, mengecewakan",2,
+rev_6725,"Gimana nih deh, ga sesuai ukuran",1,
+rev_1315,Produk ini impressive,5,aspect_based
+rev_4262,"Produk zonk, zonk",1,short_vague
+rev_1832,Kualitas cukup lumayan juga sih,3,ambiguous
+rev_5817,"Bagus, bagus banget rusaknya!",1,
+rev_1844,berkualitas sekali pembeliannya,5,short_vague
+rev_5354,"Bukan mengecewakan, tapi memuaskan!",4,
+rev_1755,Semuanya mayan juga,3,ambiguous
+rev_5331,Senang deh seller,5,
+rev_4808,"Produk ori 100%, very satisfied",5,short_vague
+rev_5472,"Kok jadi gini nih, ga cocok",1,
+rev_0592,PERFECTT SEKALII PUASS MAKSIMALL BANGETT!!!,5,emotional_exaggeration
+rev_6177,"Gimana ini nih, ga pas",1,
+rev_0321,Ancur,2,short_vague
+rev_3765,recommended sekali Kualitasnya,5,short_vague
+rev_6279,"Gimana ini dong, rusak semua",1,
+rev_0230,Receh banget sih ini mah,2,colloquial_slang
+rev_6456,"Kenapa gini, rusak semua",2,
+rev_1149,Packaging cukup lah,3,ambiguous
+rev_4129,cacat sekali Produknya,1,short_vague
+rev_5656,"Gimana nih deh, zonk banget",2,
+rev_1412,Dari awal sampai akhir outstanding,5,aspect_based
+rev_2328,"Kualitas poor, jangan beli",1,short_vague
+rev_0538,Anjir bagus bener cuan nih,5,colloquial_slang
+rev_1219,Pengalaman belanja sangat memuaskan serta terbaik,5,aspect_based
+rev_2098,"barang remarkable, ga nyesel",5,short_vague
+rev_1330,Dari awal sampai akhir premium banget bahkan top,5,aspect_based
+rev_3509,memuaskan sekali Designnya,5,short_vague
+rev_4762,Dengan budget 500rb sesuai,3,contextual
+rev_4550,Kualitas acceptable lah,3,ambiguous
+rev_3478,"Packaging luar biasa, mantap",5,short_vague
+rev_1041,"Kualitas sangat dreadful, nyesel",1,short_vague
+rev_0706,"Sangat jelek sekali, kapok",1,short_vague
+rev_2227,kapok dengan kualitas yang bad,1,aspect_based
+rev_0543,Mager bgt komplainnya ribet,2,colloquial_slang
+rev_3406,"Seller bagus, mantap",5,short_vague
+rev_4160,"Kualitas cacat, kecewa",1,short_vague
+rev_4034,Kecewa dengan Material yang terrible,1,short_vague
+rev_1108,"Packaging terrible, rugi banget",1,aspect_based
+rev_0437,"Untuk budget 15rb, ga ngoyo sih",3,contextual
+rev_1061,"sungguh terrible Overallnya, ga recommended",1,aspect_based
+rev_1992,Barang sangat remarkable,4,aspect_based
+rev_5480,"Gimana nih dong, ga sesuai gambar",1,
+rev_2664,Design sangat pathetic,1,aspect_based
+rev_3409,"Packaging bagus, puas",5,short_vague
+rev_0932,"spectacular sekali Overallnya, terbaik",4,aspect_based
+rev_0263,Bukan produk yang jelek,5,negation
+rev_4439,Seller cukup lah,3,ambiguous
+rev_1768,Produk normal serta deh,3,ambiguous
+rev_4118,jelek sekali Produknya,1,short_vague
+rev_0544,Anjir zonk parah mending skip,1,colloquial_slang
+rev_5753,"Kok gini nih, ga sesuai ekspektasi",2,
+rev_3414,Puas dengan Material yang excellent,5,short_vague
+rev_1443,Seller berkualitas tinggi excellent,5,aspect_based
+rev_6899,"Gimana nih ya, jelek banget",1,
+rev_3684,Barang berkualitas,5,short_vague
+rev_6510,"Kenapa gini deh, ga sesuai pesanan",1,
+rev_0408,Ya begitu,2,ambiguous
+rev_0472,sesuai ekspktasi harga mrah,3,typos_informal
+rev_1888,"Sangat impressive, akan beli lagi",4,aspect_based
+rev_4125,"Kualitas zonk, rugi",1,short_vague
+rev_3703,recommended sekali Packagingnya,5,short_vague
+rev_3578,"Kualitas berkualitas, recommended",5,short_vague
+rev_0511,Apa ini yang disebut best seller?,1,question_conditional
+rev_6248,Memuaskan banget sih kualitasnya,4,
+rev_6039,Mantap deh pelayanannya,4,
+rev_3126,Dari segi produk banget terrible,2,aspect_based
+rev_5246,"Kenapa bisa gini ya, ga sama",1,
+rev_5891,"Kenapa jadi gini dong, buruk parah",1,
+rev_0185,oke bgt recommended bgt pkok ny,5,typos_informal
+rev_0576,"Barang bagus, harga mahal, pengiriman cepat, overall oke",3,aspect_based
+rev_0811,Kualitas melebihi harga yang dibayarkan,5,contextual
+rev_0473,standar pasaran si,3,typos_informal
+rev_0696,Dari segi design sangat excellent,5,short_vague
+rev_2650,"Overall top, kecewa",5,aspect_based
+rev_3181,Benar-benar mengecewakan pelayanannya,2,aspect_based
+rev_1859,luar biasa sekali pembeliannya,5,aspect_based
+rev_3100,"Buruk sekali, nyesel",1,aspect_based
+rev_3221,Kualitas normal aja,3,ambiguous
+rev_2345,"jelek banget, zonk total",1,short_vague
+rev_4884,"Mantap di foto, zonk di realita!",1,
+rev_4525,Pelayanan so-so sih,3,ambiguous
+rev_3248,Transaksi normal lah,3,ambiguous
+rev_2138,"rusak banget, kapok",1,short_vague
+rev_3163,Transaksi ini horrible sekali,1,aspect_based
+rev_0468,lumayan kok sesuai hrga,3,typos_informal
+rev_6823,Gimana ya ga pas,1,
+rev_3244,Barang lumayan ya,3,ambiguous
+rev_6291,Bagus pokoknya tokonya,4,
+rev_6516,Keren emang pembeliannya,5,
+rev_3279,Overall mantap sekali lagi,5,short_vague
+rev_5070,Kenapa buruk gini nih,1,
+rev_1005,"sekali disappointing Pelayanannya, kapok",2,short_vague
+rev_0642,Anjir zonk parah receh abis,1,colloquial_slang
+rev_0381,Receh banget kualitasnya mending skip,3,colloquial_slang
+rev_1375,Seller sangat memuaskan sungguh belii,5,aspect_based
+rev_1554,Semuanya horrible,1,aspect_based
+rev_5271,"Kenapa jadi gini dong, ga sesuai ekspektasi",1,
+rev_1869,brilliant dari segala segi,4,aspect_based
+rev_1721,Kualitas standar saja,3,ambiguous
+rev_1103,"benar-benar mengecewakan Kualitasnya, kapok",2,short_vague
+rev_5022,Worth it memang,4,
+rev_6521,"Kok gini, ga sesuai warna",1,
+rev_5710,Recommended banget sih pelayanannya,5,
+rev_6567,Senang emang pelayanannya,4,
+rev_3203,Dari segi transaksi acceptable,3,ambiguous
+rev_6127,Mantap banget sih tokonya,5,
+rev_1056,"Packaging dreadful sekali, kecewa",2,short_vague
+rev_2323,material benar-benar atrocious,2,short_vague
+rev_1414,Semuanya premium banget sungguh,5,aspect_based
+rev_2697,Sungguh horrible produknya,1,aspect_based
+rev_5842,"Gimana ya nih, ga sama",1,
+rev_6400,Mantap emang produknya,5,
+rev_3308,Material murahan sekali,1,short_vague
+rev_0534,Sabi bgt seller nya goks,5,colloquial_slang
+rev_4025,Pelayanan parah,1,short_vague
+rev_4229,"Material buruk, zonk",1,short_vague
+rev_2388,Transaksi fair,3,ambiguous
+rev_2338,Produk zonk dan cacat,2,short_vague
+rev_0169,"Produk sesuai foto, size chart akurat, packaging biasa aja, seller oke",5,aspect_based
+rev_1618,Barang nya sangat mengecewakan juga,1,aspect_based
+rev_0852,"fantastic sekali Packagingnya, recommended",5,short_vague
+rev_6451,Worth it emang kualitasnya,5,
+rev_6942,"Kenapa bisa gini ya, jelek banget",1,
+rev_1786,Overall normal dan,3,ambiguous
+rev_3245,Dari segi seller normal,3,ambiguous
+rev_3550,Puas dengan Kualitas yang memuaskan,5,short_vague
+rev_5807,Senang lah pelayanannya,5,
+rev_1728,Semuanya fair enough,3,ambiguous
+rev_1965,"Seller sangat jujur, produk fantastic",4,short_vague
+rev_3794,"Packaging mantap, mantap",5,short_vague
+rev_6520,"Gimana nih deh, jelek banget",2,
+rev_3607,"Pengiriman luar biasa, puas",5,short_vague
+rev_5243,"Gimana nih ya, ga sama",2,
+rev_3592,Seller recommended banget,5,short_vague
+rev_0179,Jelex bgt gk rekomended,2,typos_informal
+rev_6849,"Kok gini sih, buruk parah",1,
+rev_6915,Top nih tokonya,5,
+rev_6794,"Gimana ini nih, ga sesuai warna",1,
+rev_2063,Transaksi bagus sekali,5,aspect_based
+rev_1620,Barang nya awful sekali juga disaster,1,aspect_based
+rev_0496,Puass maksimall ga bohongg!!!,5,emotional_exaggeration
+rev_2944,Dari segi seller banget oke,5,aspect_based
+rev_6423,Worth it memang tokonya,5,
+rev_2115,"Seller sangat responsif, produk brilliant",5,short_vague
+rev_4362,Material cukup,3,ambiguous
+rev_5910,Memuaskan banget gw produknya,5,
+rev_3893,Design ga worth it,1,short_vague
+rev_0168,"Design keren, material bagus, harga terjangkau, pengiriman cepat pula",5,aspect_based
+rev_3573,Pengiriman premium,5,short_vague
+rev_3829,Pelayanan oke,5,short_vague
+rev_6063,"Gimana nih deh, ga pas",2,
+rev_3786,"Kualitas berkualitas, puas",5,short_vague
+rev_1075,"Seller amat mengecewakan, kecewa",1,short_vague
+rev_4162,Material jelek,1,short_vague
+rev_2273,"Overall atrocious, tidak recommended",2,short_vague
+rev_3217,Material lumayan sih,3,ambiguous
+rev_3758,Pelayanan berkualitas banget,5,short_vague
+rev_3407,Pengiriman luar biasa banget,5,short_vague
+rev_6589,Memuaskan gitu seller,4,
+rev_6761,"Kok jadi gini sih, ga sesuai ukuran",2,
+rev_6772,Top banget ini seller,5,
+rev_2972,Barang sungguh outstanding,5,aspect_based
+rev_4922,Tidak puas tapi juga tidak kecewa.,3,
+rev_3832,"Pelayanan recommended, puas",5,short_vague
+rev_0503,Terrible sekalii ga bangett!!!,1,emotional_exaggeration
+rev_3783,"Produk excellent, mantap",5,short_vague
+rev_5666,Puas nih gw,5,
+rev_2153,"jelek banget, jangan beli",2,aspect_based
+rev_5339,Buruk! Material mudah rusak dan tidak tahan lama.,2,
+rev_6053,"Kenapa jadi gini deh, ga cocok",1,
+rev_4937,Cukup memuaskan,3,
+rev_2542,pembelian moderate,3,contextual
+rev_1669,Produk ini cacat banget juga jangan beli,1,aspect_based
+rev_6697,Suka banget deh seller,5,
+rev_5306,Sangat mengecewakan. Kualitas jauh dari ekspektasi.,1,
+rev_2932,Dari segi transaksi super superb,5,aspect_based
+rev_1862,"Seller sangat ramah, produk mantap",5,short_vague
+rev_3620,top sekali Barangnya,5,short_vague
+rev_6250,"Kenapa gini deh, cacat",1,
+rev_3837,Seller sangat mantap,5,short_vague
+rev_5382,Memuaskan memang barangnya,5,
+rev_1419,Pembelian ini sangat memuaskan sungguh,5,aspect_based
+rev_4032,parah sekali Pengirimannya,1,short_vague
+rev_0535,Syahdu bgt barangnya cuan,5,colloquial_slang
+rev_1425,Overall impressive sungguh top,5,aspect_based
+rev_4228,jelek sekali Pelayanannya,1,short_vague
+rev_3090,Kualitas ini zonk sekali,2,aspect_based
+rev_4901,Recommended banget sih tokonya,5,
+rev_0080,"Gak jelek gak bagus, biasa aja",2,ambiguous
+rev_6321,"Kenapa jadi gini ya, buruk parah",1,
+rev_0752,"Barang rusak, pengiriman juga zonk",2,aspect_based
+rev_5002,Oke deh barangnya,5,
+rev_4028,"Produk terrible, kecewa",1,short_vague
+rev_0095,Segitu aja,3,ambiguous
+rev_5259,Rugi? Rugi kalau ga beli! Recommended!,5,
+rev_1158,moderate aja Barangnya,3,contextual
+rev_6012,Oke gitu kualitasnya,4,
+rev_3985,Kecewa dengan Design yang terrible,1,short_vague
+rev_6836,Keren banget ini kualitasnya,4,
+rev_3780,"Packaging oke, mantap",5,short_vague
+rev_2522,Dari segi material rata-rata,3,contextual
+rev_1090,"Pengiriman awful benar-benar, rugi",1,short_vague
+rev_3759,"Packaging berkualitas, recommended",5,short_vague
+rev_2927,Transaksi ini top sekali,5,aspect_based
+rev_3316,Standar aja sekali,3,short_vague
+rev_4967,Mengecewakan sekali. Sudah komplain tapi diabaikan.,1,
+rev_4184,parah sekali Pelayanannya,1,short_vague
+rev_5828,"Kenapa jadi gini, ga sesuai warna",1,
+rev_1295,Transaksi amazing banget serta,5,aspect_based
+rev_6244,"Gimana ya deh, mengecewakan",1,
+rev_6560,Bagus memang barangnya,5,
+rev_1002,"disappointing sekali Pelayanannya, zonk",1,short_vague
+rev_1407,Seller super oke juga,5,aspect_based
+rev_3782,Material sangat oke,5,short_vague
+rev_0742,disappointed dengan pelayanan yang mengecewakan,2,aspect_based
+rev_2759,Acceptable kok,3,ambiguous
+rev_2549,transaksi rata-rata,3,contextual
+rev_0937,"sekali luar biasa Produknya, ga nyesel",4,aspect_based
+rev_1599,Overall cacat banget,1,aspect_based
+rev_2550,packaging average,3,contextual
+rev_4536,Seller normal sih,3,ambiguous
+rev_5902,"Gimana nih deh, ga sesuai pesanan",1,
+rev_2588,"Brilliant really, worth it",5,aspect_based
+rev_0435,Produk solid tapi warna agak pudar,2,mixed_sentiment
+rev_1373,Pengalaman belanja benar-benar mantap juga puas banget,5,aspect_based
+rev_3076,Seller ini bad sekali,2,aspect_based
+rev_3303,Sungguh parah sekali lagi,1,short_vague
+rev_1805,Pembelian biasa aja aja,3,ambiguous
+rev_2133,"Seller ga helpful, produk parah",1,short_vague
+rev_2575,"Overall recommended, rugi",5,aspect_based
+rev_4385,standar aja,3,ambiguous
+rev_3443,oke sekali Kualitasnya,5,short_vague
+rev_5714,Luar biasa! Luar biasa mengecewakan!,1,
+rev_5628,Puas gitu pembeliannya,4,
+rev_3362,Pelayanan top banget,5,short_vague
+rev_6824,Worth it pokoknya,4,
+rev_6588,Memuaskan banget pelayanannya,5,
+rev_3469,Puas dengan Pengiriman yang recommended,5,short_vague

@@ -1,0 +1,101 @@
+review_id,pred_sentiment,pred_topics,latency_ms,is_valid,failed,attempts,validation_error,input_tokens,output_tokens,cost_usd,model,cached,classified_at
+rev_6480,negative,"[""product quality""]",1022.1923,True,False,1,,666,13,0.0001077,gemini-3.5-flash-lite,True,2026-12-02T03:18:28.319442+00:00
+rev_2462,neutral,"[""product quality""]",796.3694,True,False,1,,662,13,0.0001071,gemini-3.5-flash-lite,True,2026-12-02T03:18:29.218301+00:00
+rev_2879,positive,"[""product quality""]",730.8828,True,False,1,,663,13,0.00010725,gemini-3.5-flash-lite,True,2026-12-02T03:18:30.050179+00:00
+rev_6799,positive,[],529.8742,True,False,1,,662,11,0.0001059,gemini-3.5-flash-lite,True,2026-12-02T03:18:30.681232+00:00
+rev_6336,positive,"[""product quality""]",578.8846,True,False,1,,664,13,0.0001074,gemini-3.5-flash-lite,True,2026-12-02T03:18:31.361165+00:00
+rev_4402,neutral,[],520.8828,True,False,1,,663,11,0.00010605,gemini-3.5-flash-lite,True,2026-12-02T03:18:31.982821+00:00
+rev_2173,negative,[],569.0336,True,False,1,,662,11,0.0001059,gemini-3.5-flash-lite,True,2026-12-02T03:18:32.652692+00:00
+rev_2476,neutral,"[""price""]",495.5455,True,False,1,,664,12,0.0001068,gemini-3.5-flash-lite,True,2026-12-02T03:18:33.249008+00:00
+rev_1566,negative,"[""service""]",547.2702,True,False,1,,665,12,0.00010695,gemini-3.5-flash-lite,True,2026-12-02T03:18:33.897123+00:00
+rev_1608,negative,"[""product quality""]",565.0377,True,False,1,,665,13,0.00010755,gemini-3.5-flash-lite,True,2026-12-02T03:18:34.563124+00:00
+rev_2680,negative,"[""product quality"", ""service""]",788.1138,True,False,1,,666,16,0.0001095,gemini-3.5-flash-lite,True,2026-12-02T03:20:25.164187+00:00
+rev_5843,positive,"[""product quality""]",547.1947,True,False,1,,663,13,0.00010725,gemini-3.5-flash-lite,True,2026-12-02T03:20:25.812424+00:00
+rev_1197,positive,"[""product quality""]",472.5438,True,False,1,,663,13,0.00010725,gemini-3.5-flash-lite,True,2026-12-02T03:20:26.386244+00:00
+rev_5170,negative,"[""product quality"", ""service""]",720.4652,True,False,1,,672,16,0.0001104,gemini-3.5-flash-lite,True,2026-12-02T03:20:27.207574+00:00
+rev_1074,negative,"[""product quality""]",532.0798,True,False,1,,669,13,0.00010815,gemini-3.5-flash-lite,True,2026-12-02T03:20:27.840493+00:00
+rev_3422,positive,"[""shipping""]",413.21,True,False,1,,664,12,0.0001068,gemini-3.5-flash-lite,True,2026-12-02T03:20:28.354841+00:00
+rev_5969,positive,"[""product quality""]",1017.7081,True,False,1,,663,13,0.00010725,gemini-3.5-flash-lite,True,2026-12-02T03:20:29.474841+00:00
+rev_4546,neutral,"[""product quality""]",578.2613,True,False,1,,662,13,0.0001071,gemini-3.5-flash-lite,True,2026-12-02T03:20:30.154573+00:00
+rev_4383,neutral,"[""service""]",549.3404,True,False,1,,661,12,0.00010635,gemini-3.5-flash-lite,True,2026-12-02T03:20:30.805032+00:00
+rev_4157,negative,"[""shipping""]",500.9894,True,False,1,,665,12,0.00010695,gemini-3.5-flash-lite,True,2026-12-02T03:20:31.406874+00:00
+rev_3656,positive,"[""service""]",531.748,True,False,1,,665,12,0.00010695,gemini-3.5-flash-lite,True,2026-12-02T03:20:32.039782+00:00
+rev_0239,negative,"[""packaging""]",487.2031,True,False,1,,672,12,0.000108,gemini-3.5-flash-lite,True,2026-12-02T03:20:32.627937+00:00
+rev_3792,positive,"[""product quality""]",624.0068,True,False,1,,664,13,0.0001074,gemini-3.5-flash-lite,True,2026-12-02T03:20:33.352856+00:00
+rev_1215,positive,"[""product quality""]",375.8233,True,False,1,,664,13,0.0001074,gemini-3.5-flash-lite,True,2026-12-02T03:20:33.831523+00:00
+rev_2402,positive,"[""price""]",622.4034,True,False,1,,661,12,0.00010635,gemini-3.5-flash-lite,True,2026-12-02T03:20:34.555324+00:00
+rev_6233,negative,"[""product quality""]",514.8369,True,False,1,,665,13,0.00010755,gemini-3.5-flash-lite,True,2026-12-02T03:20:35.170948+00:00
+rev_6376,negative,"[""product quality""]",548.6264,True,False,1,,664,13,0.0001074,gemini-3.5-flash-lite,True,2026-12-02T03:20:35.820698+00:00
+rev_5718,positive,"[""product quality"", ""price""]",512.1226,True,False,1,,665,31,0.00011835,gemini-3.5-flash-lite,True,2026-12-02T03:20:36.434178+00:00
+rev_6151,positive,"[""service""]",575.5805,True,False,1,,662,12,0.0001065,gemini-3.5-flash-lite,True,2026-12-02T03:20:37.111005+00:00
+rev_6009,neutral,"[""service""]",770.0747,True,False,2,,661,12,0.00010635,gemini-3.5-flash-lite,True,2026-12-02T03:20:37.982082+00:00
+rev_3206,positive,"[""shipping""]",598.0062,True,False,1,,663,12,0.00010665,gemini-3.5-flash-lite,True,2026-12-02T03:20:38.682233+00:00
+rev_2722,negative,"[""product quality""]",562.3884,True,False,1,,663,13,0.00010725,gemini-3.5-flash-lite,True,2026-12-02T03:22:00.466282+00:00
+rev_6747,positive,[],726.6545,True,False,1,,662,11,0.0001059,gemini-3.5-flash-lite,True,2026-12-02T03:22:03.194038+00:00
+rev_5245,positive,"[""service""]",398.5098,True,False,1,,663,12,0.00010665,gemini-3.5-flash-lite,True,2026-12-02T03:20:39.923291+00:00
+rev_4905,positive,[],777.5051,True,False,1,,668,11,0.0001068,gemini-3.5-flash-lite,True,2026-12-02T03:22:05.972682+00:00
+rev_0177,neutral,"[""product quality"", ""price""]",560.5504,True,False,1,,676,16,0.000111,gemini-3.5-flash-lite,True,2026-12-02T03:20:41.003724+00:00
+rev_1803,positive,"[""product quality""]",831.3632,True,False,2,,664,13,0.0001074,gemini-3.5-flash-lite,True,2026-12-02T03:20:41.936004+00:00
+rev_5045,negative,"[""service""]",529.9798,True,False,1,,672,12,0.000108,gemini-3.5-flash-lite,True,2026-12-02T03:22:08.504186+00:00
+rev_1438,positive,"[""product quality""]",471.0839,True,False,1,,663,13,0.00010725,gemini-3.5-flash-lite,True,2026-12-02T03:22:10.976476+00:00
+rev_1372,positive,[],571.4425,True,False,1,,664,11,0.0001062,gemini-3.5-flash-lite,True,2026-12-02T03:22:13.549695+00:00
+rev_6562,negative,"[""product quality""]",489.9465,True,False,1,,665,13,0.00010755,gemini-3.5-flash-lite,True,2026-12-02T03:22:16.041345+00:00
+rev_2517,neutral,"[""service""]",449.9524,True,False,1,,662,12,0.0001065,gemini-3.5-flash-lite,True,2026-12-02T03:22:18.492643+00:00
+rev_3613,positive,"[""product quality""]",518.605,True,False,1,,661,13,0.00010695,gemini-3.5-flash-lite,True,2026-12-02T03:22:21.012734+00:00
+rev_6028,positive,"[""product quality""]",367.3495,True,False,1,,663,13,0.00010725,gemini-3.5-flash-lite,True,2026-12-02T03:22:23.380953+00:00
+rev_2457,positive,"[""price"", ""product quality""]",561.0625,True,False,1,,663,16,0.00010905,gemini-3.5-flash-lite,True,2026-12-02T03:22:25.943373+00:00
+rev_4990,neutral,[],509.2014,True,False,1,,665,11,0.00010635,gemini-3.5-flash-lite,True,2026-12-02T03:22:28.454180+00:00
+rev_4374,neutral,[],605.0251,True,False,1,,661,11,0.00010575,gemini-3.5-flash-lite,True,2026-12-02T03:22:31.060494+00:00
+rev_0245,negative,"[""product quality""]",497.7635,True,False,1,,668,13,0.000108,gemini-3.5-flash-lite,True,2026-12-02T03:22:33.559459+00:00
+rev_0865,positive,[],668.3194,True,False,1,,664,11,0.0001062,gemini-3.5-flash-lite,True,2026-12-02T03:22:36.229411+00:00
+rev_5737,negative,"[""product quality""]",671.2802,True,False,1,,665,26,0.00011535,gemini-3.5-flash-lite,True,2026-12-02T03:22:38.901638+00:00
+rev_0469,neutral,[],454.0326,True,False,1,,664,11,0.0001062,gemini-3.5-flash-lite,True,2026-12-02T03:22:41.356752+00:00
+rev_0101,positive,[],593.5229,True,False,1,,661,11,0.00010575,gemini-3.5-flash-lite,True,2026-12-02T03:22:43.951370+00:00
+rev_4381,neutral,"[""product quality""]",628.2264,True,False,1,,663,13,0.00010725,gemini-3.5-flash-lite,True,2026-12-02T03:22:46.580822+00:00
+rev_4128,negative,"[""shipping"", ""price""]",523.8865,True,False,1,,664,15,0.0001086,gemini-3.5-flash-lite,True,2026-12-02T03:22:49.106176+00:00
+rev_2548,neutral,"[""shipping""]",418.3786,True,False,1,,662,12,0.0001065,gemini-3.5-flash-lite,True,2026-12-02T03:22:51.525952+00:00
+rev_1912,positive,[],521.7164,True,False,1,,662,11,0.0001059,gemini-3.5-flash-lite,True,2026-12-02T03:22:54.049179+00:00
+rev_4602,neutral,"[""product quality""]",561.459,True,False,1,,661,13,0.00010695,gemini-3.5-flash-lite,True,2026-12-02T03:22:56.611813+00:00
+rev_0217,negative,"[""product quality""]",563.4968,True,False,1,,668,26,0.0001158,gemini-3.5-flash-lite,True,2026-12-02T03:22:59.176351+00:00
+rev_2275,negative,"[""product quality""]",730.6589,True,False,1,,666,13,0.0001077,gemini-3.5-flash-lite,True,2026-12-02T03:23:01.908139+00:00
+rev_4047,negative,"[""packaging""]",465.9346,True,False,1,,665,12,0.00010695,gemini-3.5-flash-lite,True,2026-12-02T03:23:19.512934+00:00
+rev_1744,neutral,"[""product quality""]",509.72,True,False,1,,663,13,0.00010725,gemini-3.5-flash-lite,True,2026-12-02T03:23:37.173186+00:00
+rev_0800,neutral,[],412.4985,True,False,1,,661,11,0.00010575,gemini-3.5-flash-lite,True,2026-12-02T03:23:39.586733+00:00
+rev_2149,negative,"[""product quality"", ""service""]",484.9669,True,False,1,,666,16,0.0001095,gemini-3.5-flash-lite,True,2026-12-02T03:23:42.072855+00:00
+rev_0037,neutral,"[""product quality"", ""packaging""]",476.1664,True,False,1,,667,16,0.00010965,gemini-3.5-flash-lite,True,2026-12-02T03:23:44.550125+00:00
+rev_4442,neutral,"[""packaging""]",512.8056,True,False,1,,660,12,0.0001062,gemini-3.5-flash-lite,True,2026-12-02T03:23:47.063896+00:00
+rev_0842,positive,"[""shipping""]",803.0271,True,False,1,,666,12,0.0001071,gemini-3.5-flash-lite,True,2026-12-02T03:23:49.868299+00:00
+rev_3063,negative,"[""product quality""]",599.7089,True,False,1,,663,13,0.00010725,gemini-3.5-flash-lite,True,2026-12-02T03:23:52.469654+00:00
+rev_1657,negative,[],675.6851,True,False,1,,665,11,0.00010635,gemini-3.5-flash-lite,True,2026-12-02T03:23:55.146705+00:00
+rev_3404,positive,"[""shipping""]",541.1765,True,False,1,,665,12,0.00010695,gemini-3.5-flash-lite,True,2026-12-02T03:23:57.689155+00:00
+rev_4840,negative,"[""product quality"", ""service""]",551.211,True,False,1,,665,16,0.00010935,gemini-3.5-flash-lite,True,2026-12-02T03:24:00.241741+00:00
+rev_2024,positive,"[""product quality"", ""service""]",516.0123,True,False,1,,664,16,0.0001092,gemini-3.5-flash-lite,True,2026-12-02T03:24:02.759173+00:00
+rev_3044,positive,[],496.1778,True,False,1,,665,11,0.00010635,gemini-3.5-flash-lite,True,2026-12-02T03:24:05.256576+00:00
+rev_1317,positive,[],515.6108,True,False,1,,664,11,0.0001062,gemini-3.5-flash-lite,True,2026-12-02T03:24:07.773135+00:00
+rev_2197,negative,[],536.0079,True,False,1,,664,11,0.0001062,gemini-3.5-flash-lite,True,2026-12-02T03:24:10.310347+00:00
+rev_4556,neutral,"[""product quality""]",566.9359,True,False,1,,662,13,0.0001071,gemini-3.5-flash-lite,True,2026-12-02T03:24:12.878635+00:00
+rev_2471,neutral,[],504.461,True,False,1,,661,11,0.00010575,gemini-3.5-flash-lite,True,2026-12-02T03:24:15.384434+00:00
+rev_6173,positive,"[""product quality""]",546.8358,True,False,1,,663,13,0.00010725,gemini-3.5-flash-lite,True,2026-12-02T03:24:33.094337+00:00
+rev_0233,positive,"[""product quality""]",643.0173,True,False,1,,667,13,0.00010785,gemini-3.5-flash-lite,True,2026-12-02T03:24:35.738762+00:00
+rev_6003,negative,"[""product quality""]",656.4067,True,False,1,,666,13,0.0001077,gemini-3.5-flash-lite,True,2026-12-02T03:24:38.396318+00:00
+rev_4224,negative,"[""product quality"", ""price""]",556.8715,True,False,1,,665,16,0.00010935,gemini-3.5-flash-lite,True,2026-12-02T03:24:40.954699+00:00
+rev_2155,negative,[],438.9938,True,False,1,,664,11,0.0001062,gemini-3.5-flash-lite,True,2026-12-02T03:24:43.394771+00:00
+rev_5916,positive,"[""product quality""]",449.617,True,False,1,,663,13,0.00010725,gemini-3.5-flash-lite,True,2026-12-02T03:24:45.846235+00:00
+rev_2392,neutral,[],533.1287,True,False,1,,662,11,0.0001059,gemini-3.5-flash-lite,True,2026-12-02T03:24:48.380295+00:00
+rev_3298,negative,"[""service""]",536.3551,True,False,1,,662,12,0.0001065,gemini-3.5-flash-lite,True,2026-12-02T03:24:50.918021+00:00
+rev_2687,negative,"[""service""]",1155.2029,True,False,1,,665,12,0.00010695,gemini-3.5-flash-lite,True,2026-12-02T03:24:54.075668+00:00
+rev_4394,positive,"[""service""]",581.19,True,False,1,,660,12,0.0001062,gemini-3.5-flash-lite,True,2026-12-02T03:24:56.657977+00:00
+rev_2164,negative,"[""product quality"", ""service""]",523.3183,True,False,1,,665,16,0.00010935,gemini-3.5-flash-lite,True,2026-12-02T03:24:59.183249+00:00
+rev_5466,positive,"[""service""]",512.7098,True,False,1,,662,12,0.0001065,gemini-3.5-flash-lite,True,2026-12-02T03:25:01.697318+00:00
+rev_6551,positive,"[""product quality""]",454.9207,True,False,1,,663,13,0.00010725,gemini-3.5-flash-lite,True,2026-12-02T03:25:04.153513+00:00
+rev_3214,neutral,[],700.703,True,False,1,,661,11,0.00010575,gemini-3.5-flash-lite,True,2026-12-02T03:25:06.855399+00:00
+rev_6044,positive,"[""service""]",554.0699,True,False,1,,664,12,0.0001068,gemini-3.5-flash-lite,True,2026-12-02T03:25:09.410586+00:00
+rev_2045,positive,"[""product quality"", ""service""]",805.88,True,False,2,,665,16,0.00010935,gemini-3.5-flash-lite,True,2026-12-02T03:21:03.778056+00:00
+rev_0050,neutral,"[""product quality""]",533.2037,True,False,1,,671,13,0.00010845,gemini-3.5-flash-lite,True,2026-12-02T03:25:11.945030+00:00
+rev_2184,negative,"[""product quality""]",552.0423,True,False,1,,663,13,0.00010725,gemini-3.5-flash-lite,True,2026-12-02T03:25:14.498934+00:00
+rev_3277,positive,"[""product quality""]",781.8297,True,False,1,,661,13,0.00010695,gemini-3.5-flash-lite,True,2026-12-02T03:25:32.422222+00:00
+rev_4900,positive,"[""product quality""]",485.5435,True,False,1,,671,13,0.00010845,gemini-3.5-flash-lite,True,2026-12-02T03:25:34.909645+00:00
+rev_1047,negative,"[""product quality""]",586.1915,True,False,1,,665,26,0.00011535,gemini-3.5-flash-lite,True,2026-12-02T03:25:37.497714+00:00
+rev_6536,negative,[],535.6215,True,False,1,,668,11,0.0001068,gemini-3.5-flash-lite,True,2026-12-02T03:25:40.035119+00:00
+rev_1242,positive,"[""product quality""]",528.3357,True,False,1,,664,13,0.0001074,gemini-3.5-flash-lite,True,2026-12-02T03:25:42.565018+00:00
+rev_0734,negative,"[""product quality""]",679.3444,True,False,1,,665,13,0.00010755,gemini-3.5-flash-lite,True,2026-12-02T03:25:45.246877+00:00

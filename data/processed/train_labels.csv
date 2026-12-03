@@ -1,0 +1,301 @@
+review_id,comment,sentiment,topics,suggested_sentiment,suggested_topics,suggestion_valid,changed_sentiment,changed_topics,changed,labeled_at
+rev_7017,Worth it deh pembeliannya,positive,"[""other""]",nan,[],False,False,False,False,2026-11-30T12:08:38.788519+00:00
+rev_0833,Biasa saja tidak ada yang spesial,neutral,[],nan,[],False,False,False,False,2026-11-30T12:08:45.598018+00:00
+rev_5039,"Wow banget deh, kirain bakal jelek ternyata bagus!",positive,[],nan,[],False,False,False,False,2026-11-30T12:08:58.531582+00:00
+rev_2899,Sangat terrible sekali,negative,[],nan,[],False,False,False,False,2026-11-30T12:09:02.357714+00:00
+rev_1221,Produk ini exceptional sungguh terbaik,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:09:08.127417+00:00
+rev_0132,Standar aja,neutral,[],nan,[],False,False,False,False,2026-11-30T12:09:52.351855+00:00
+rev_0429,jlek prh gk worth,negative,[],nan,[],False,False,False,False,2026-11-30T12:09:57.861536+00:00
+rev_4848,"Gimana nih dong, kecewa parah",negative,[],nan,[],False,False,False,False,2026-11-30T12:10:00.968054+00:00
+rev_5247,Oke memang pelayanannya,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T12:10:07.090971+00:00
+rev_3018,Produk ini recommended sekali,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:10:10.241989+00:00
+rev_6643,Mantap nih kualitasnya,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:10:12.993258+00:00
+rev_6815,"Kenapa gini ya, ga sesuai ukuran",negative,"[""other""]",nan,[],False,False,False,False,2026-11-30T12:10:20.214282+00:00
+rev_1084,"Pelayanan atrocious, terrible banget",negative,"[""service""]",nan,[],False,False,False,False,2026-11-30T12:10:25.572842+00:00
+rev_3000,Produk super wonderful,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:10:30.167776+00:00
+rev_2182,"Overall poor, tidak recommended",negative,[],nan,[],False,False,False,False,2026-11-30T12:10:36.637586+00:00
+rev_3412,Pelayanan sangat berkualitas,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T12:10:39.988262+00:00
+rev_2077,kualitas benar-benar wonderful,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:10:44.232033+00:00
+rev_4350,Material normal aja,neutral,[],nan,[],False,False,False,False,2026-11-30T12:10:47.165444+00:00
+rev_4450,Design fair lah,neutral,[],nan,[],False,False,False,False,2026-11-30T12:10:50.254439+00:00
+rev_3733,Barang sangat mantap,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:10:52.963776+00:00
+rev_3077,Dari segi kualitas very rusak,negative,[],nan,[],False,False,False,False,2026-11-30T12:10:55.887041+00:00
+rev_6357,"Kok gini, cacat",negative,[],nan,[],False,False,False,False,2026-11-30T12:10:58.567994+00:00
+rev_0319,Lumayan sih,neutral,[],nan,[],False,False,False,False,2026-11-30T12:11:00.728037+00:00
+rev_2890,Barang so-so saja,neutral,[],nan,[],False,False,False,False,2026-11-30T12:11:02.770040+00:00
+rev_4331,"Packaging terrible, zonk",negative,"[""packaging""]",nan,[],False,False,False,False,2026-11-30T12:11:05.788376+00:00
+rev_0927,"Material top banget, top",positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:11:08.607538+00:00
+rev_5273,"Tidak kecewa sama sekali, mantap!",positive,[],nan,[],False,False,False,False,2026-11-30T12:13:00.707979+00:00
+rev_4838,"Transaksi sangat memuaskan, seller profesional dan produk berkualitas tinggi",positive,"[""product quality"", ""service""]",nan,[],False,False,False,False,2026-11-30T12:13:05.621943+00:00
+rev_0756,"Seller ga jujur, produk mengecewakan",negative,"[""product quality"", ""service""]",nan,[],False,False,False,False,2026-11-30T12:13:10.164285+00:00
+rev_6236,"Kenapa gini deh, ga cocok",negative,[],nan,[],False,False,False,False,2026-11-30T12:13:12.883182+00:00
+rev_3671,Pengiriman top banget,positive,"[""shipping""]",nan,[],False,False,False,False,2026-11-30T12:13:15.745779+00:00
+rev_3016,Dari segi barang luar biasa wonderful,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:13:18.926904+00:00
+rev_6743,"Gimana ini, kecewa parah",negative,[],nan,[],False,False,False,False,2026-11-30T12:13:21.057505+00:00
+rev_3599,Puas dengan Material yang recommended,positive,[],nan,[],False,False,False,False,2026-11-30T12:13:35.048718+00:00
+rev_0393,Harga bersahabat tapi kualitas bikin nangis,negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:13:43.425446+00:00
+rev_1978,Puas dengan seller yang mantap,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T12:14:00.761711+00:00
+rev_6937,Senang emang produknya,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:14:04.282433+00:00
+rev_2746,Pembelian lumayan,neutral,[],nan,[],False,False,False,False,2026-11-30T12:14:07.309836+00:00
+rev_0457,ngecewain bgt seller ny,negative,"[""service""]",nan,[],False,False,False,False,2026-11-30T12:14:10.117434+00:00
+rev_2820,Barang rusak semua,negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:14:13.390808+00:00
+rev_1512,Barang nya zonk total serta,negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:14:16.236418+00:00
+rev_4310,Design sangat buruk,negative,"[""other""]",nan,[],False,False,False,False,2026-11-30T12:14:21.449397+00:00
+rev_1649,Dari awal sampai akhir cacat banget dan,negative,[],nan,[],False,False,False,False,2026-11-30T12:14:25.255427+00:00
+rev_6911,"Kenapa jadi gini sih, ga sesuai warna",negative,[],nan,[],False,False,False,False,2026-11-30T12:14:27.680687+00:00
+rev_3043,Banget superb barangnya,positive,[],nan,[],False,False,False,False,2026-11-30T12:14:31.099854+00:00
+rev_3852,zonk sekali Packagingnya,negative,"[""packaging""]",nan,[],False,False,False,False,2026-11-30T12:14:34.200145+00:00
+rev_4352,Design biasa lah,neutral,"[""other""]",nan,[],False,False,False,False,2026-11-30T12:17:02.286648+00:00
+rev_2916,parah sekali sekali,negative,[],nan,[],False,False,False,False,2026-11-30T12:17:04.770012+00:00
+rev_2862,Barang cacat semua,negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:17:07.641009+00:00
+rev_0079,Tidak akan beli lagi,negative,[],nan,[],False,False,False,False,2026-11-30T12:17:10.077842+00:00
+rev_3543,recommended sekali Designnya,positive,[],nan,[],False,False,False,False,2026-11-30T12:17:13.682949+00:00
+rev_0712,"Barang parah banget, kualitas juga parah",negative,[],nan,[],False,False,False,False,2026-11-30T12:17:17.231851+00:00
+rev_4513,Produk so-so lah,neutral,[],nan,[],False,False,False,False,2026-11-30T12:17:19.231708+00:00
+rev_4750,Dengan budget 50rb mengecewakan,negative,"[""price""]",nan,[],False,False,False,False,2026-11-30T12:17:24.453017+00:00
+rev_4726,Tidak sesuai harga,negative,"[""price""]",nan,[],False,False,False,False,2026-11-30T12:17:35.160949+00:00
+rev_5848,Keren banget emang,positive,[],nan,[],False,False,False,False,2026-11-30T12:17:37.933099+00:00
+rev_5582,Oke banget gw produknya,positive,[],nan,[],False,False,False,False,2026-11-30T12:17:40.251936+00:00
+rev_3779,Puas dengan Material yang memuaskan,positive,[],nan,[],False,False,False,False,2026-11-30T12:17:42.469964+00:00
+rev_5962,"Kenapa gini sih, ga sesuai warna",negative,[],nan,[],False,False,False,False,2026-11-30T12:17:44.758289+00:00
+rev_6897,"Kok bisa gini ya, beda banget",negative,[],nan,[],False,False,False,False,2026-11-30T12:17:46.921622+00:00
+rev_5667,"Kok bisa gini, mengecewakan",negative,[],nan,[],False,False,False,False,2026-11-30T12:17:52.783356+00:00
+rev_6725,"Gimana nih deh, ga sesuai ukuran",negative,[],nan,[],False,False,False,False,2026-11-30T12:17:55.690493+00:00
+rev_1315,Produk ini impressive,positive,[],nan,[],False,False,False,False,2026-11-30T12:17:59.401612+00:00
+rev_4262,"Produk zonk, zonk",negative,[],nan,[],False,False,False,False,2026-11-30T12:18:01.575784+00:00
+rev_1832,Kualitas cukup lumayan juga sih,neutral,[],nan,[],False,False,False,False,2026-11-30T12:18:04.099953+00:00
+rev_5817,"Bagus, bagus banget rusaknya!",negative,[],nan,[],False,False,False,False,2026-11-30T12:18:07.145366+00:00
+rev_1844,berkualitas sekali pembeliannya,positive,[],nan,[],False,False,False,False,2026-11-30T12:18:10.681716+00:00
+rev_5354,"Bukan mengecewakan, tapi memuaskan!",positive,[],nan,[],False,False,False,False,2026-11-30T12:18:34.546911+00:00
+rev_1755,Semuanya mayan juga,neutral,[],nan,[],False,False,False,False,2026-11-30T12:19:20.641775+00:00
+rev_5331,Senang deh seller,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T12:19:23.253105+00:00
+rev_4808,"Produk ori 100%, very satisfied",positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:19:26.852065+00:00
+rev_5472,"Kok jadi gini nih, ga cocok",negative,[],nan,[],False,False,False,False,2026-11-30T12:19:30.140995+00:00
+rev_0592,PERFECTT SEKALII PUASS MAKSIMALL BANGETT!!!,positive,[],nan,[],False,False,False,False,2026-11-30T12:19:32.772009+00:00
+rev_6177,"Gimana ini nih, ga pas",negative,[],nan,[],False,False,False,False,2026-11-30T12:19:38.356448+00:00
+rev_0321,Ancur,negative,[],nan,[],False,False,False,False,2026-11-30T12:19:40.178340+00:00
+rev_3765,recommended sekali Kualitasnya,positive,[],nan,[],False,False,False,False,2026-11-30T12:19:42.715410+00:00
+rev_6279,"Gimana ini dong, rusak semua",negative,[],nan,[],False,False,False,False,2026-11-30T12:19:50.719361+00:00
+rev_0230,Receh banget sih ini mah,negative,[],nan,[],False,False,False,False,2026-11-30T12:19:54.685122+00:00
+rev_6456,"Kenapa gini, rusak semua",negative,[],nan,[],False,False,False,False,2026-11-30T12:19:56.734310+00:00
+rev_1149,Packaging cukup lah,neutral,"[""packaging""]",nan,[],False,False,False,False,2026-11-30T12:19:59.542932+00:00
+rev_4129,cacat sekali Produknya,negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:20:02.403858+00:00
+rev_5656,"Gimana nih deh, zonk banget",negative,[],nan,[],False,False,False,False,2026-11-30T12:20:04.908249+00:00
+rev_1412,Dari awal sampai akhir outstanding,positive,[],nan,[],False,False,False,False,2026-11-30T12:20:07.861799+00:00
+rev_2328,"Kualitas poor, jangan beli",negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:20:10.927997+00:00
+rev_0538,Anjir bagus bener cuan nih,positive,[],nan,[],False,False,False,False,2026-11-30T12:20:17.227360+00:00
+rev_1219,Pengalaman belanja sangat memuaskan serta terbaik,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T12:20:24.666454+00:00
+rev_2098,"barang remarkable, ga nyesel",positive,[],nan,[],False,False,False,False,2026-11-30T12:20:27.674088+00:00
+rev_1330,Dari awal sampai akhir premium banget bahkan top,positive,[],nan,[],False,False,False,False,2026-11-30T12:20:31.391599+00:00
+rev_3509,memuaskan sekali Designnya,positive,"[""other""]",nan,[],False,False,False,False,2026-11-30T12:21:00.681518+00:00
+rev_4762,Dengan budget 500rb sesuai,positive,"[""product quality"", ""price""]",nan,[],False,False,False,False,2026-11-30T12:21:07.301084+00:00
+rev_4550,Kualitas acceptable lah,positive,[],nan,[],False,False,False,False,2026-11-30T12:21:10.776179+00:00
+rev_3478,"Packaging luar biasa, mantap",positive,"[""packaging""]",nan,[],False,False,False,False,2026-11-30T12:21:13.888848+00:00
+rev_1041,"Kualitas sangat dreadful, nyesel",negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:21:18.867754+00:00
+rev_0706,"Sangat jelek sekali, kapok",negative,[],nan,[],False,False,False,False,2026-11-30T12:21:21.228417+00:00
+rev_2227,kapok dengan kualitas yang bad,negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:21:50.733484+00:00
+rev_0543,Mager bgt komplainnya ribet,negative,[],nan,[],False,False,False,False,2026-11-30T12:21:53.860538+00:00
+rev_3406,"Seller bagus, mantap",positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T12:21:57.395422+00:00
+rev_4160,"Kualitas cacat, kecewa",negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:22:00.170183+00:00
+rev_4034,Kecewa dengan Material yang terrible,negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:22:03.514275+00:00
+rev_1108,"Packaging terrible, rugi banget",negative,"[""packaging""]",nan,[],False,False,False,False,2026-11-30T12:22:07.267304+00:00
+rev_0437,"Untuk budget 15rb, ga ngoyo sih",neutral,"[""price""]",nan,[],False,False,False,False,2026-11-30T12:22:14.390645+00:00
+rev_1061,"sungguh terrible Overallnya, ga recommended",negative,[],nan,[],False,False,False,False,2026-11-30T12:22:22.568891+00:00
+rev_1992,Barang sangat remarkable,positive,[],nan,[],False,False,False,False,2026-11-30T12:22:26.253765+00:00
+rev_5480,"Gimana nih dong, ga sesuai gambar",negative,[],nan,[],False,False,False,False,2026-11-30T12:22:29.461055+00:00
+rev_2664,Design sangat pathetic,negative,[],nan,[],False,False,False,False,2026-11-30T12:22:31.465786+00:00
+rev_3409,"Packaging bagus, puas",positive,"[""packaging""]",nan,[],False,False,False,False,2026-11-30T12:22:35.802870+00:00
+rev_0932,"spectacular sekali Overallnya, terbaik",positive,[],nan,[],False,False,False,False,2026-11-30T12:22:38.594519+00:00
+rev_0263,Bukan produk yang jelek,neutral,"[""other""]",nan,[],False,False,False,False,2026-11-30T12:23:03.465365+00:00
+rev_4439,Seller cukup lah,neutral,"[""service""]",nan,[],False,False,False,False,2026-11-30T12:23:06.796881+00:00
+rev_1768,Produk normal serta deh,neutral,[],nan,[],False,False,False,False,2026-11-30T12:23:09.588810+00:00
+rev_4118,jelek sekali Produknya,negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:23:12.387897+00:00
+rev_0544,Anjir zonk parah mending skip,negative,[],nan,[],False,False,False,False,2026-11-30T12:23:14.492959+00:00
+rev_5753,"Kok gini nih, ga sesuai ekspektasi",negative,[],nan,[],False,False,False,False,2026-11-30T12:23:17.545459+00:00
+rev_3414,Puas dengan Material yang excellent,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T12:23:20.588745+00:00
+rev_1443,Seller berkualitas tinggi excellent,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T12:23:23.953467+00:00
+rev_6899,"Gimana nih ya, jelek banget",negative,[],nan,[],False,False,False,False,2026-11-30T12:23:27.180501+00:00
+rev_3684,Barang berkualitas,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:23:07.289186+00:00
+rev_6510,"Kenapa gini deh, ga sesuai pesanan",negative,[],nan,[],False,False,False,False,2026-11-30T13:23:12.320160+00:00
+rev_0408,Ya begitu,neutral,[],nan,[],False,False,False,False,2026-11-30T13:23:16.200994+00:00
+rev_0472,sesuai ekspktasi harga mrah,positive,"[""price""]",nan,[],False,False,False,False,2026-11-30T13:23:21.377312+00:00
+rev_1888,"Sangat impressive, akan beli lagi",positive,[],nan,[],False,False,False,False,2026-11-30T13:23:25.261973+00:00
+rev_4125,"Kualitas zonk, rugi",negative,[],nan,[],False,False,False,False,2026-11-30T13:23:28.604233+00:00
+rev_3703,recommended sekali Packagingnya,positive,"[""packaging""]",nan,[],False,False,False,False,2026-11-30T13:23:32.967408+00:00
+rev_3578,"Kualitas berkualitas, recommended",positive,[],nan,[],False,False,False,False,2026-11-30T13:23:43.221799+00:00
+rev_0511,Apa ini yang disebut best seller?,negative,[],nan,[],False,False,False,False,2026-11-30T13:23:50.827429+00:00
+rev_6248,Memuaskan banget sih kualitasnya,positive,[],nan,[],False,False,False,False,2026-11-30T13:23:53.567546+00:00
+rev_6039,Mantap deh pelayanannya,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:23:56.945838+00:00
+rev_3126,Dari segi produk banget terrible,negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:24:02.509336+00:00
+rev_5246,"Kenapa bisa gini ya, ga sama",negative,[],nan,[],False,False,False,False,2026-11-30T13:24:05.439514+00:00
+rev_5891,"Kenapa jadi gini dong, buruk parah",negative,[],nan,[],False,False,False,False,2026-11-30T13:24:08.230893+00:00
+rev_0185,oke bgt recommended bgt pkok ny,positive,[],nan,[],False,False,False,False,2026-11-30T13:24:34.000349+00:00
+rev_0576,"Barang bagus, harga mahal, pengiriman cepat, overall oke",positive,"[""product quality"", ""shipping"", ""price""]",nan,[],False,False,False,False,2026-11-30T13:24:28.475452+00:00
+rev_0811,Kualitas melebihi harga yang dibayarkan,positive,"[""product quality"", ""price""]",nan,[],False,False,False,False,2026-11-30T13:24:41.144837+00:00
+rev_0473,standar pasaran si,neutral,[],nan,[],False,False,False,False,2026-11-30T13:24:43.383546+00:00
+rev_0696,Dari segi design sangat excellent,positive,[],nan,[],False,False,False,False,2026-11-30T13:24:47.020164+00:00
+rev_2650,"Overall top, kecewa",negative,[],nan,[],False,False,False,False,2026-11-30T13:24:50.758664+00:00
+rev_3181,Benar-benar mengecewakan pelayanannya,negative,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:24:56.550130+00:00
+rev_1859,luar biasa sekali pembeliannya,positive,[],nan,[],False,False,False,False,2026-11-30T13:25:00.969594+00:00
+rev_3100,"Buruk sekali, nyesel",negative,[],nan,[],False,False,False,False,2026-11-30T13:25:45.325397+00:00
+rev_3221,Kualitas normal aja,neutral,[],nan,[],False,False,False,False,2026-11-30T13:25:48.226235+00:00
+rev_2345,"jelek banget, zonk total",negative,[],nan,[],False,False,False,False,2026-11-30T13:25:52.356628+00:00
+rev_4884,"Mantap di foto, zonk di realita!",negative,[],nan,[],False,False,False,False,2026-11-30T13:26:04.362635+00:00
+rev_4525,Pelayanan so-so sih,neutral,[],nan,[],False,False,False,False,2026-11-30T13:26:06.704597+00:00
+rev_3248,Transaksi normal lah,neutral,[],nan,[],False,False,False,False,2026-11-30T13:26:11.064387+00:00
+rev_2138,"rusak banget, kapok",negative,[],nan,[],False,False,False,False,2026-11-30T13:26:13.685134+00:00
+rev_3163,Transaksi ini horrible sekali,negative,[],nan,[],False,False,False,False,2026-11-30T13:26:16.345111+00:00
+rev_0468,lumayan kok sesuai hrga,positive,[],nan,[],False,False,False,False,2026-11-30T13:26:21.324165+00:00
+rev_6823,Gimana ya ga pas,negative,[],nan,[],False,False,False,False,2026-11-30T13:26:24.611603+00:00
+rev_3244,Barang lumayan ya,neutral,[],nan,[],False,False,False,False,2026-11-30T13:26:26.453094+00:00
+rev_6291,Bagus pokoknya tokonya,positive,[],nan,[],False,False,False,False,2026-11-30T13:26:28.839754+00:00
+rev_6516,Keren emang pembeliannya,positive,[],nan,[],False,False,False,False,2026-11-30T13:26:30.977962+00:00
+rev_3279,Overall mantap sekali lagi,positive,[],nan,[],False,False,False,False,2026-11-30T13:26:32.954250+00:00
+rev_5070,Kenapa buruk gini nih,negative,[],nan,[],False,False,False,False,2026-11-30T13:26:34.918460+00:00
+rev_1005,"sekali disappointing Pelayanannya, kapok",negative,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:26:40.395282+00:00
+rev_0642,Anjir zonk parah receh abis,negative,[],nan,[],False,False,False,False,2026-11-30T13:26:43.525845+00:00
+rev_0381,Receh banget kualitasnya mending skip,negative,[],nan,[],False,False,False,False,2026-11-30T13:26:46.874313+00:00
+rev_1375,Seller sangat memuaskan sungguh belii,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:26:50.300097+00:00
+rev_1554,Semuanya horrible,negative,[],nan,[],False,False,False,False,2026-11-30T13:26:53.311933+00:00
+rev_5271,"Kenapa jadi gini dong, ga sesuai ekspektasi",negative,[],nan,[],False,False,False,False,2026-11-30T13:26:56.712102+00:00
+rev_1869,brilliant dari segala segi,positive,[],nan,[],False,False,False,False,2026-11-30T13:27:02.096213+00:00
+rev_1721,Kualitas standar saja,neutral,[],nan,[],False,False,False,False,2026-11-30T13:27:04.814302+00:00
+rev_1103,"benar-benar mengecewakan Kualitasnya, kapok",negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:27:08.946417+00:00
+rev_5022,Worth it memang,positive,[],nan,[],False,False,False,False,2026-11-30T13:27:12.086167+00:00
+rev_6521,"Kok gini, ga sesuai warna",negative,[],nan,[],False,False,False,False,2026-11-30T13:27:14.239277+00:00
+rev_5710,Recommended banget sih pelayanannya,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:27:17.017388+00:00
+rev_6567,Senang emang pelayanannya,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:27:21.197707+00:00
+rev_3203,Dari segi transaksi acceptable,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:27:24.139068+00:00
+rev_6127,Mantap banget sih tokonya,positive,[],nan,[],False,False,False,False,2026-11-30T13:27:26.750558+00:00
+rev_1056,"Packaging dreadful sekali, kecewa",negative,"[""packaging""]",nan,[],False,False,False,False,2026-11-30T13:27:37.294345+00:00
+rev_2323,material benar-benar atrocious,negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:27:54.880651+00:00
+rev_1414,Semuanya premium banget sungguh,positive,[],nan,[],False,False,False,False,2026-11-30T13:27:58.418818+00:00
+rev_2697,Sungguh horrible produknya,negative,[],nan,[],False,False,False,False,2026-11-30T13:28:03.672945+00:00
+rev_5842,"Gimana ya nih, ga sama",negative,[],nan,[],False,False,False,False,2026-11-30T13:28:07.500133+00:00
+rev_6400,Mantap emang produknya,positive,[],nan,[],False,False,False,False,2026-11-30T13:29:02.233738+00:00
+rev_3308,Material murahan sekali,negative,[],nan,[],False,False,False,False,2026-11-30T13:29:06.837949+00:00
+rev_0534,Sabi bgt seller nya goks,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:29:10.519491+00:00
+rev_4025,Pelayanan parah,negative,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:29:13.436945+00:00
+rev_4229,"Material buruk, zonk",negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:29:16.700088+00:00
+rev_2388,Transaksi fair,neutral,[],nan,[],False,False,False,False,2026-11-30T13:29:20.182855+00:00
+rev_2338,Produk zonk dan cacat,negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:29:23.206184+00:00
+rev_0169,"Produk sesuai foto, size chart akurat, packaging biasa aja, seller oke",positive,"[""product quality"", ""shipping"", ""packaging"", ""service""]",nan,[],False,False,False,False,2026-11-30T13:29:39.141960+00:00
+rev_1618,Barang nya sangat mengecewakan juga,negative,[],nan,[],False,False,False,False,2026-11-30T13:29:43.667453+00:00
+rev_0852,"fantastic sekali Packagingnya, recommended",positive,"[""packaging""]",nan,[],False,False,False,False,2026-11-30T13:29:47.883783+00:00
+rev_6451,Worth it emang kualitasnya,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:29:50.718832+00:00
+rev_6942,"Kenapa bisa gini ya, jelek banget",negative,[],nan,[],False,False,False,False,2026-11-30T13:29:53.255027+00:00
+rev_1786,Overall normal dan,neutral,[],nan,[],False,False,False,False,2026-11-30T13:29:56.109951+00:00
+rev_3245,Dari segi seller normal,neutral,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:29:59.930417+00:00
+rev_3550,Puas dengan Kualitas yang memuaskan,positive,[],nan,[],False,False,False,False,2026-11-30T13:30:02.292637+00:00
+rev_5807,Senang lah pelayanannya,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:30:06.112557+00:00
+rev_1728,Semuanya fair enough,neutral,[],nan,[],False,False,False,False,2026-11-30T13:30:08.562932+00:00
+rev_1965,"Seller sangat jujur, produk fantastic",positive,"[""product quality"", ""service""]",nan,[],False,False,False,False,2026-11-30T13:30:12.445680+00:00
+rev_3794,"Packaging mantap, mantap",positive,"[""packaging""]",nan,[],False,False,False,False,2026-11-30T13:30:15.821636+00:00
+rev_6520,"Gimana nih deh, jelek banget",negative,[],nan,[],False,False,False,False,2026-11-30T13:30:18.805584+00:00
+rev_3607,"Pengiriman luar biasa, puas",positive,"[""shipping""]",nan,[],False,False,False,False,2026-11-30T13:30:21.968268+00:00
+rev_5243,"Gimana nih ya, ga sama",negative,[],nan,[],False,False,False,False,2026-11-30T13:30:23.965897+00:00
+rev_3592,Seller recommended banget,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:30:26.740839+00:00
+rev_0179,Jelex bgt gk rekomended,negative,[],nan,[],False,False,False,False,2026-11-30T13:30:30.048401+00:00
+rev_6849,"Kok gini sih, buruk parah",negative,[],nan,[],False,False,False,False,2026-11-30T13:30:32.312239+00:00
+rev_6915,Top nih tokonya,positive,[],nan,[],False,False,False,False,2026-11-30T13:30:34.492337+00:00
+rev_6794,"Gimana ini nih, ga sesuai warna",negative,[],nan,[],False,False,False,False,2026-11-30T13:30:36.886364+00:00
+rev_2063,Transaksi bagus sekali,positive,[],nan,[],False,False,False,False,2026-11-30T13:30:40.325084+00:00
+rev_1620,Barang nya awful sekali juga disaster,negative,[],nan,[],False,False,False,False,2026-11-30T13:30:44.007128+00:00
+rev_0496,Puass maksimall ga bohongg!!!,positive,[],nan,[],False,False,False,False,2026-11-30T13:30:46.820169+00:00
+rev_2944,Dari segi seller banget oke,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:30:49.948241+00:00
+rev_6423,Worth it memang tokonya,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:30:53.128791+00:00
+rev_2115,"Seller sangat responsif, produk brilliant",positive,"[""product quality"", ""service""]",nan,[],False,False,False,False,2026-11-30T13:30:56.707195+00:00
+rev_4362,Material cukup,neutral,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:30:59.548564+00:00
+rev_5910,Memuaskan banget gw produknya,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:31:02.422676+00:00
+rev_3893,Design ga worth it,negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:31:05.448517+00:00
+rev_0168,"Design keren, material bagus, harga terjangkau, pengiriman cepat pula",positive,"[""product quality"", ""shipping"", ""price""]",nan,[],False,False,False,False,2026-11-30T13:31:12.200209+00:00
+rev_3573,Pengiriman premium,positive,"[""shipping""]",nan,[],False,False,False,False,2026-11-30T13:31:15.156582+00:00
+rev_3829,Pelayanan oke,neutral,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:31:17.831882+00:00
+rev_6063,"Gimana nih deh, ga pas",negative,[],nan,[],False,False,False,False,2026-11-30T13:31:20.402855+00:00
+rev_3786,"Kualitas berkualitas, puas",positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:31:23.581011+00:00
+rev_1075,"Seller amat mengecewakan, kecewa",negative,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:31:26.500080+00:00
+rev_4162,Material jelek,negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:31:29.609052+00:00
+rev_2273,"Overall atrocious, tidak recommended",negative,[],nan,[],False,False,False,False,2026-11-30T13:31:32.899731+00:00
+rev_3217,Material lumayan sih,neutral,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:31:35.818160+00:00
+rev_3758,Pelayanan berkualitas banget,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:31:39.413834+00:00
+rev_3407,Pengiriman luar biasa banget,positive,"[""shipping""]",nan,[],False,False,False,False,2026-11-30T13:31:42.355157+00:00
+rev_6589,Memuaskan gitu seller,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:31:45.532686+00:00
+rev_6761,"Kok jadi gini sih, ga sesuai ukuran",negative,[],nan,[],False,False,False,False,2026-11-30T13:31:48.747036+00:00
+rev_6772,Top banget ini seller,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:31:56.971833+00:00
+rev_2972,Barang sungguh outstanding,positive,[],nan,[],False,False,False,False,2026-11-30T13:32:00.857961+00:00
+rev_4922,Tidak puas tapi juga tidak kecewa.,neutral,[],nan,[],False,False,False,False,2026-11-30T13:32:03.795770+00:00
+rev_3832,"Pelayanan recommended, puas",positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:32:06.861532+00:00
+rev_0503,Terrible sekalii ga bangett!!!,negative,[],nan,[],False,False,False,False,2026-11-30T13:32:16.345006+00:00
+rev_3783,"Produk excellent, mantap",positive,[],nan,[],False,False,False,False,2026-11-30T13:32:21.788804+00:00
+rev_5666,Puas nih gw,positive,[],nan,[],False,False,False,False,2026-11-30T13:32:23.811722+00:00
+rev_2153,"jelek banget, jangan beli",negative,[],nan,[],False,False,False,False,2026-11-30T13:32:25.938857+00:00
+rev_5339,Buruk! Material mudah rusak dan tidak tahan lama.,negative,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:32:30.698602+00:00
+rev_6053,"Kenapa jadi gini deh, ga cocok",negative,[],nan,[],False,False,False,False,2026-11-30T13:33:39.180978+00:00
+rev_4937,Cukup memuaskan,positive,[],nan,[],False,False,False,False,2026-11-30T13:33:42.162627+00:00
+rev_2542,pembelian moderate,neutral,[],nan,[],False,False,False,False,2026-11-30T13:33:52.069391+00:00
+rev_1669,Produk ini cacat banget juga jangan beli,negative,[],nan,[],False,False,False,False,2026-11-30T13:33:54.768262+00:00
+rev_6697,Suka banget deh seller,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:33:57.448526+00:00
+rev_5306,Sangat mengecewakan. Kualitas jauh dari ekspektasi.,negative,[],nan,[],False,False,False,False,2026-11-30T13:34:00.561733+00:00
+rev_2932,Dari segi transaksi super superb,positive,[],nan,[],False,False,False,False,2026-11-30T13:34:07.236396+00:00
+rev_1862,"Seller sangat ramah, produk mantap",positive,"[""product quality"", ""service""]",nan,[],False,False,False,False,2026-11-30T13:34:11.177226+00:00
+rev_3620,top sekali Barangnya,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:34:14.716347+00:00
+rev_6250,"Kenapa gini deh, cacat",negative,[],nan,[],False,False,False,False,2026-11-30T13:34:17.094838+00:00
+rev_3837,Seller sangat mantap,positive,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:34:22.189010+00:00
+rev_5382,Memuaskan memang barangnya,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:34:26.204930+00:00
+rev_1419,Pembelian ini sangat memuaskan sungguh,positive,[],nan,[],False,False,False,False,2026-11-30T13:34:29.487086+00:00
+rev_4032,parah sekali Pengirimannya,negative,"[""shipping""]",nan,[],False,False,False,False,2026-11-30T13:34:32.891867+00:00
+rev_0535,Syahdu bgt barangnya cuan,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:34:35.986126+00:00
+rev_1425,Overall impressive sungguh top,positive,[],nan,[],False,False,False,False,2026-11-30T13:34:39.689402+00:00
+rev_4228,jelek sekali Pelayanannya,negative,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:34:43.127178+00:00
+rev_3090,Kualitas ini zonk sekali,negative,[],nan,[],False,False,False,False,2026-11-30T13:34:47.284780+00:00
+rev_4901,Recommended banget sih tokonya,positive,[],nan,[],False,False,False,False,2026-11-30T13:34:50.709576+00:00
+rev_0080,"Gak jelek gak bagus, biasa aja",neutral,[],nan,[],False,False,False,False,2026-11-30T13:34:54.452952+00:00
+rev_6321,"Kenapa jadi gini ya, buruk parah",negative,[],nan,[],False,False,False,False,2026-11-30T13:34:57.972700+00:00
+rev_0752,"Barang rusak, pengiriman juga zonk",negative,"[""product quality"", ""shipping""]",nan,[],False,False,False,False,2026-11-30T13:35:01.375134+00:00
+rev_5002,Oke deh barangnya,neutral,[],nan,[],False,False,False,False,2026-11-30T13:35:13.988079+00:00
+rev_4028,"Produk terrible, kecewa",negative,[],nan,[],False,False,False,False,2026-11-30T13:35:17.160621+00:00
+rev_0095,Segitu aja,neutral,[],nan,[],False,False,False,False,2026-11-30T13:35:19.126272+00:00
+rev_5259,Rugi? Rugi kalau ga beli! Recommended!,positive,[],nan,[],False,False,False,False,2026-11-30T13:35:22.936006+00:00
+rev_1158,moderate aja Barangnya,neutral,[],nan,[],False,False,False,False,2026-11-30T13:35:25.670499+00:00
+rev_6012,Oke gitu kualitasnya,positive,[],nan,[],False,False,False,False,2026-11-30T13:35:27.819167+00:00
+rev_3985,Kecewa dengan Design yang terrible,negative,[],nan,[],False,False,False,False,2026-11-30T13:35:30.585597+00:00
+rev_6836,Keren banget ini kualitasnya,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:35:34.197666+00:00
+rev_3780,"Packaging oke, mantap",positive,"[""packaging""]",nan,[],False,False,False,False,2026-11-30T13:35:37.113894+00:00
+rev_2522,Dari segi material rata-rata,neutral,[],nan,[],False,False,False,False,2026-11-30T13:35:40.985990+00:00
+rev_1090,"Pengiriman awful benar-benar, rugi",negative,"[""shipping""]",nan,[],False,False,False,False,2026-11-30T13:35:44.447501+00:00
+rev_3759,"Packaging berkualitas, recommended",positive,"[""packaging""]",nan,[],False,False,False,False,2026-11-30T13:35:48.670636+00:00
+rev_2927,Transaksi ini top sekali,positive,"[""other""]",nan,[],False,False,False,False,2026-11-30T13:35:57.265347+00:00
+rev_3316,Standar aja sekali,neutral,[],nan,[],False,False,False,False,2026-11-30T13:35:59.888473+00:00
+rev_4967,Mengecewakan sekali. Sudah komplain tapi diabaikan.,negative,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:36:03.452581+00:00
+rev_4184,parah sekali Pelayanannya,negative,"[""service""]",nan,[],False,False,False,False,2026-11-30T13:36:08.203944+00:00
+rev_5828,"Kenapa jadi gini, ga sesuai warna",negative,"[""other""]",nan,[],False,False,False,False,2026-11-30T13:36:11.710067+00:00
+rev_1295,Transaksi amazing banget serta,positive,"[""other""]",nan,[],False,False,False,False,2026-11-30T13:36:16.518143+00:00
+rev_6244,"Gimana ya deh, mengecewakan",negative,"[""other""]",nan,[],False,False,False,False,2026-11-30T13:36:19.624599+00:00
+rev_6560,Bagus memang barangnya,positive,"[""product quality""]",nan,[],False,False,False,False,2026-11-30T13:36:23.043937+00:00
+rev_1002,"disappointing sekali Pelayanannya, zonk",negative,"[""service""]",nan,[],False,False,False,False,2026-12-01T08:39:56.278919+00:00
+rev_1407,Seller super oke juga,positive,"[""service""]",nan,[],False,False,False,False,2026-12-01T08:40:00.597290+00:00
+rev_3782,Material sangat oke,positive,"[""product quality""]",nan,[],False,False,False,False,2026-12-01T08:40:03.265874+00:00
+rev_0742,disappointed dengan pelayanan yang mengecewakan,negative,"[""service""]",nan,[],False,False,False,False,2026-12-01T08:40:06.353159+00:00
+rev_2759,Acceptable kok,neutral,[],nan,[],False,False,False,False,2026-12-01T08:40:08.919827+00:00
+rev_2549,transaksi rata-rata,neutral,[],nan,[],False,False,False,False,2026-12-01T08:40:11.020735+00:00
+rev_0937,"sekali luar biasa Produknya, ga nyesel",positive,"[""product quality""]",nan,[],False,False,False,False,2026-12-01T08:40:14.325640+00:00
+rev_1599,Overall cacat banget,negative,[],nan,[],False,False,False,False,2026-12-01T08:40:16.887310+00:00
+rev_2550,packaging average,neutral,"[""packaging""]",nan,[],False,False,False,False,2026-12-01T08:40:20.320009+00:00
+rev_4536,Seller normal sih,neutral,"[""service""]",nan,[],False,False,False,False,2026-12-01T08:40:23.941451+00:00
+rev_5902,"Gimana nih deh, ga sesuai pesanan",negative,[],nan,[],False,False,False,False,2026-12-01T08:40:28.740695+00:00
+rev_2588,"Brilliant really, worth it",positive,[],nan,[],False,False,False,False,2026-12-01T08:40:32.656890+00:00
+rev_0435,Produk solid tapi warna agak pudar,neutral,[],nan,[],False,False,False,False,2026-12-01T08:40:39.403655+00:00
+rev_1373,Pengalaman belanja benar-benar mantap juga puas banget,positive,"[""service""]",nan,[],False,False,False,False,2026-12-01T08:40:43.055345+00:00
+rev_3076,Seller ini bad sekali,negative,"[""service""]",nan,[],False,False,False,False,2026-12-01T08:40:45.844524+00:00
+rev_3303,Sungguh parah sekali lagi,negative,"[""other""]",nan,[],False,False,False,False,2026-12-01T08:40:49.047966+00:00
+rev_1805,Pembelian biasa aja aja,neutral,[],nan,[],False,False,False,False,2026-12-01T08:40:51.494898+00:00
+rev_2133,"Seller ga helpful, produk parah",negative,"[""product quality"", ""service"", ""other""]",nan,[],False,False,False,False,2026-12-01T08:40:56.326539+00:00
+rev_2575,"Overall recommended, rugi",negative,[],nan,[],False,False,False,False,2026-12-01T08:41:00.734081+00:00
+rev_4385,standar aja,neutral,[],nan,[],False,False,False,False,2026-12-01T08:41:02.556143+00:00
+rev_3443,oke sekali Kualitasnya,positive,"[""product quality""]",nan,[],False,False,False,False,2026-12-01T08:41:06.670412+00:00
+rev_5714,Luar biasa! Luar biasa mengecewakan!,negative,"[""other""]",nan,[],False,False,False,False,2026-12-01T08:41:10.619390+00:00
+rev_5628,Puas gitu pembeliannya,positive,[],nan,[],False,False,False,False,2026-12-01T08:41:13.203325+00:00
+rev_3362,Pelayanan top banget,positive,"[""service""]",nan,[],False,False,False,False,2026-12-01T08:41:15.657504+00:00
+rev_6824,Worth it pokoknya,positive,[],nan,[],False,False,False,False,2026-12-01T08:41:17.782349+00:00
+rev_6588,Memuaskan banget pelayanannya,positive,"[""service""]",nan,[],False,False,False,False,2026-12-01T08:41:20.423218+00:00
+rev_3469,Puas dengan Pengiriman yang recommended,positive,"[""shipping""]",,[],False,False,False,False,2026-12-01T08:41:24.480715+00:00

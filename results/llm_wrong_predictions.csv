@@ -1,0 +1,45 @@
+review_id,comment,true_sentiment,pred_sentiment,sentiment_correct,true_topics,pred_topics,topics_correct
+rev_6480,"Kok jadi gini sih, zonk banget",positive,negative,False,"[""price"", ""product quality""]","[""product quality""]",False
+rev_2462,Dari segi kualitas standard,negative,neutral,False,"[""product quality"", ""service"", ""shipping""]","[""product quality""]",False
+rev_6799,Recommended nih pembeliannya,positive,positive,True,"[""service""]",[],False
+rev_1566,Transaksi parah banget juga jangan beli,negative,negative,True,"[""price"", ""service"", ""shipping""]","[""service""]",False
+rev_1608,Produk ini zonk total bahkan,negative,negative,True,"[""packaging"", ""price"", ""product quality"", ""service"", ""shipping""]","[""product quality""]",False
+rev_2680,"Design mengecewakan, seller buruk",negative,negative,True,"[""packaging"", ""product quality"", ""service""]","[""product quality"", ""service""]",False
+rev_5843,Senang memang barangnya,positive,positive,True,[],"[""product quality""]",False
+rev_1197,Barang oke deh sih,neutral,positive,False,[],"[""product quality""]",False
+rev_5170,Kecewa berat! Produk cacat dan seller tidak tanggung jawab.,negative,negative,True,"[""packaging"", ""product quality"", ""service""]","[""product quality"", ""service""]",False
+rev_1074,"mengecewakan sekali Barangnya, ga recommended",negative,negative,True,[],"[""product quality""]",False
+rev_3422,"Pengiriman top, mantap",positive,positive,True,[],"[""shipping""]",False
+rev_4546,Barang cukup sih,neutral,neutral,True,[],"[""product quality""]",False
+rev_1215,Pembelian ini berkualitas tinggi juga,positive,positive,True,[],"[""product quality""]",False
+rev_2402,harga memadai,neutral,positive,False,"[""price""]","[""price""]",True
+rev_6233,"Kok bisa gini deh, ga pas",negative,negative,True,"[""other""]","[""product quality""]",False
+rev_6376,"Kok gini nih, rusak semua",negative,negative,True,"[""packaging"", ""shipping""]","[""product quality""]",False
+rev_6009,Oke gitu seller,neutral,neutral,True,[],"[""service""]",False
+rev_3206,Pengiriman mayan sih,neutral,positive,False,"[""shipping""]","[""shipping""]",True
+rev_0177,"Desain oke, fungsional, harga bersahabat, tapi material agak cheap feeling",positive,neutral,False,"[""price""]","[""price"", ""product quality""]",False
+rev_1803,Kualitas cukup lumayan juga,neutral,positive,False,[],"[""product quality""]",False
+rev_1438,Kualitas remarkable jempol,positive,positive,True,[],"[""product quality""]",False
+rev_1372,Semuanya impressive juga puas banget,positive,positive,True,"[""packaging"", ""price"", ""product quality"", ""service"", ""shipping""]",[],False
+rev_6562,"Kok gini dong, ga sesuai warna",negative,negative,True,"[""service"", ""shipping""]","[""product quality""]",False
+rev_5737,"Kok jadi gini dong, rusak semua",negative,negative,True,"[""packaging""]","[""product quality""]",False
+rev_0101,Masih oke,neutral,positive,False,[],[],True
+rev_4381,Produk lumayan aja,neutral,neutral,True,[],"[""product quality""]",False
+rev_4128,Pengiriman sangat ga worth it,negative,negative,True,"[""shipping""]","[""price"", ""shipping""]",False
+rev_2548,Ya reguler aja,neutral,neutral,True,[],"[""shipping""]",False
+rev_1912,recommended dari segala segi,neutral,positive,False,[],[],True
+rev_4602,Material standar sih,neutral,neutral,True,[],"[""product quality""]",False
+rev_2275,"Sangat rusak, tidak akan beli lagi",negative,negative,True,"[""packaging"", ""product quality""]","[""product quality""]",False
+rev_1744,Kualitas fair enough serta,neutral,neutral,True,[],"[""product quality""]",False
+rev_0037,Produk ori tapi packingnya kurang rapi,negative,neutral,False,"[""packaging""]","[""packaging"", ""product quality""]",False
+rev_4442,Packaging biasa,neutral,neutral,True,[],"[""packaging""]",False
+rev_4840,"Wow, senang banget ditipu!",negative,negative,True,"[""service""]","[""product quality"", ""service""]",False
+rev_4556,Produk acceptable sih,positive,neutral,False,"[""product quality""]","[""product quality""]",True
+rev_6173,Puas sih produknya,positive,positive,True,[],"[""product quality""]",False
+rev_0233,"Syahdu banget barangnya, mantul",positive,positive,True,[],"[""product quality""]",False
+rev_4224,ga worth it sekali Kualitasnya,negative,negative,True,"[""product quality""]","[""price"", ""product quality""]",False
+rev_2155,"horrible banget, kapok",negative,negative,True,"[""other""]",[],False
+rev_3214,Lumayan aja,neutral,neutral,True,"[""other""]",[],False
+rev_0050,"Barang sesuai ekspektasi, cuma garansi cuma sebulan",positive,neutral,False,"[""product quality""]","[""product quality""]",True
+rev_4900,Bagus banget! Bahan tebal dan jahitan rapi.,positive,positive,True,"[""other"", ""product quality""]","[""product quality""]",False
+rev_6536,"Gimana ya dong, kecewa parah",negative,negative,True,"[""other""]",[],False
